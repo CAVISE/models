@@ -1,0 +1,7086 @@
+{
+  "dataset": "ModelNet40",
+  "category": "car",
+  "citation": "Z. Wu, S. Song, A. Khosla, F. Yu, L. Zhang, X. Tang, J. Xiao. 3D ShapeNets: A Deep Representation for Volumetric Shapes. CVPR 2015.",
+  "dimensions_m": [
+    4.3,
+    1.9081515779117204,
+    1.2614721688939723
+  ],
+  "fit": "length",
+  "max_faces": 5000,
+  "models": [
+    {
+      "id": "car_0001",
+      "bundle": "modelnet40-car_0001",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0001.off",
+      "source_faces": 121558,
+      "faces": 4995,
+      "vertices": 2377,
+      "size_m": [
+        4.3,
+        1.828,
+        1.5
+      ],
+      "car_mesh": "modelnet40-car_0001/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0001/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        756,
+        332,
+        722,
+        342,
+        966,
+        585,
+        867,
+        633
+      ]
+    },
+    {
+      "id": "car_0002",
+      "bundle": "modelnet40-car_0002",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0002.off",
+      "source_faces": 63819,
+      "faces": 4998,
+      "vertices": 1654,
+      "size_m": [
+        4.3,
+        1.701,
+        1.584
+      ],
+      "car_mesh": "modelnet40-car_0002/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0002/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        775,
+        541,
+        795,
+        603,
+        887,
+        523,
+        888,
+        568
+      ]
+    },
+    {
+      "id": "car_0003",
+      "bundle": "modelnet40-car_0003",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0003.off",
+      "source_faces": 21982,
+      "faces": 4973,
+      "vertices": 2385,
+      "size_m": [
+        4.3,
+        2.094,
+        1.781
+      ],
+      "car_mesh": "modelnet40-car_0003/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0003/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        809,
+        612,
+        759,
+        542,
+        852,
+        304,
+        868,
+        564
+      ]
+    },
+    {
+      "id": "car_0004",
+      "bundle": "modelnet40-car_0004",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0004.off",
+      "source_faces": 65204,
+      "faces": 4996,
+      "vertices": 2216,
+      "size_m": [
+        4.3,
+        1.639,
+        1.241
+      ],
+      "car_mesh": "modelnet40-car_0004/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0004/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        678,
+        796,
+        692,
+        749,
+        594,
+        473,
+        648,
+        482
+      ]
+    },
+    {
+      "id": "car_0005",
+      "bundle": "modelnet40-car_0005",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0005.off",
+      "source_faces": 115558,
+      "faces": 4999,
+      "vertices": 2095,
+      "size_m": [
+        4.3,
+        1.865,
+        1.165
+      ],
+      "car_mesh": "modelnet40-car_0005/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0005/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        725,
+        598,
+        904,
+        615,
+        836,
+        385,
+        766,
+        386
+      ]
+    },
+    {
+      "id": "car_0006",
+      "bundle": "modelnet40-car_0006",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0006.off",
+      "source_faces": 18014,
+      "faces": 5000,
+      "vertices": 2498,
+      "size_m": [
+        4.3,
+        1.771,
+        1.459
+      ],
+      "car_mesh": "modelnet40-car_0006/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0006/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        984,
+        319,
+        980,
+        322,
+        825,
+        392,
+        830,
+        386
+      ]
+    },
+    {
+      "id": "car_0007",
+      "bundle": "modelnet40-car_0007",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0007.off",
+      "source_faces": 13164,
+      "faces": 4999,
+      "vertices": 2729,
+      "size_m": [
+        4.3,
+        1.924,
+        1.104
+      ],
+      "car_mesh": "modelnet40-car_0007/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0007/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        620,
+        528,
+        605,
+        516,
+        899,
+        550,
+        905,
+        547
+      ]
+    },
+    {
+      "id": "car_0008",
+      "bundle": "modelnet40-car_0008",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0008.off",
+      "source_faces": 8445,
+      "faces": 4968,
+      "vertices": 2817,
+      "size_m": [
+        4.3,
+        1.548,
+        1.035
+      ],
+      "car_mesh": "modelnet40-car_0008/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0008/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        689,
+        336,
+        719,
+        371,
+        868,
+        636,
+        827,
+        779
+      ]
+    },
+    {
+      "id": "car_0009",
+      "bundle": "modelnet40-car_0009",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0009.off",
+      "source_faces": 10198,
+      "faces": 4995,
+      "vertices": 2591,
+      "size_m": [
+        4.3,
+        1.853,
+        1.333
+      ],
+      "car_mesh": "modelnet40-car_0009/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0009/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        362,
+        488,
+        358,
+        485,
+        660,
+        976,
+        679,
+        1124
+      ]
+    },
+    {
+      "id": "car_0010",
+      "bundle": "modelnet40-car_0010",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0010.off",
+      "source_faces": 29215,
+      "faces": 4999,
+      "vertices": 2458,
+      "size_m": [
+        4.3,
+        2.003,
+        1.886
+      ],
+      "car_mesh": "modelnet40-car_0010/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0010/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        711,
+        723,
+        615,
+        688,
+        743,
+        524,
+        660,
+        466
+      ]
+    },
+    {
+      "id": "car_0011",
+      "bundle": "modelnet40-car_0011",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0011.off",
+      "source_faces": 29559,
+      "faces": 4994,
+      "vertices": 2393,
+      "size_m": [
+        4.3,
+        2.16,
+        1.675
+      ],
+      "car_mesh": "modelnet40-car_0011/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0011/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        773,
+        629,
+        802,
+        639,
+        707,
+        396,
+        745,
+        449
+      ]
+    },
+    {
+      "id": "car_0012",
+      "bundle": "modelnet40-car_0012",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0012.off",
+      "source_faces": 30212,
+      "faces": 4998,
+      "vertices": 2375,
+      "size_m": [
+        4.3,
+        1.671,
+        1.243
+      ],
+      "car_mesh": "modelnet40-car_0012/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0012/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        593,
+        698,
+        589,
+        717,
+        741,
+        406,
+        791,
+        589
+      ]
+    },
+    {
+      "id": "car_0013",
+      "bundle": "modelnet40-car_0013",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0013.off",
+      "source_faces": 51068,
+      "faces": 4998,
+      "vertices": 2512,
+      "size_m": [
+        4.3,
+        2.056,
+        1.231
+      ],
+      "car_mesh": "modelnet40-car_0013/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0013/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        764,
+        581,
+        622,
+        597,
+        681,
+        685,
+        540,
+        754
+      ]
+    },
+    {
+      "id": "car_0014",
+      "bundle": "modelnet40-car_0014",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0014.off",
+      "source_faces": 8597,
+      "faces": 4911,
+      "vertices": 2614,
+      "size_m": [
+        4.3,
+        1.637,
+        1.354
+      ],
+      "car_mesh": "modelnet40-car_0014/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0014/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        633,
+        469,
+        639,
+        414,
+        628,
+        826,
+        614,
+        839
+      ]
+    },
+    {
+      "id": "car_0015",
+      "bundle": "modelnet40-car_0015",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0015.off",
+      "source_faces": 128200,
+      "faces": 4959,
+      "vertices": 2312,
+      "size_m": [
+        4.3,
+        1.967,
+        1.608
+      ],
+      "car_mesh": "modelnet40-car_0015/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0015/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        649,
+        636,
+        699,
+        613,
+        715,
+        476,
+        737,
+        516
+      ]
+    },
+    {
+      "id": "car_0016",
+      "bundle": "modelnet40-car_0016",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0016.off",
+      "source_faces": 1428,
+      "faces": 1428,
+      "vertices": 996,
+      "size_m": [
+        4.3,
+        1.546,
+        1.151
+      ],
+      "car_mesh": "modelnet40-car_0016/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0016/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        296,
+        105,
+        295,
+        100,
+        276,
+        72,
+        287,
+        73
+      ]
+    },
+    {
+      "id": "car_0017",
+      "bundle": "modelnet40-car_0017",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0017.off",
+      "source_faces": 22209,
+      "faces": 4995,
+      "vertices": 2475,
+      "size_m": [
+        4.3,
+        2.103,
+        2.01
+      ],
+      "car_mesh": "modelnet40-car_0017/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0017/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        724,
+        427,
+        725,
+        398,
+        1033,
+        358,
+        1045,
+        368
+      ]
+    },
+    {
+      "id": "car_0018",
+      "bundle": "modelnet40-car_0018",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0018.off",
+      "source_faces": 37748,
+      "faces": 4996,
+      "vertices": 1992,
+      "size_m": [
+        4.3,
+        2.118,
+        1.169
+      ],
+      "car_mesh": "modelnet40-car_0018/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0018/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        669,
+        719,
+        809,
+        723,
+        691,
+        467,
+        734,
+        559
+      ]
+    },
+    {
+      "id": "car_0019",
+      "bundle": "modelnet40-car_0019",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0019.off",
+      "source_faces": 24851,
+      "faces": 4998,
+      "vertices": 2260,
+      "size_m": [
+        4.3,
+        1.936,
+        1.123
+      ],
+      "car_mesh": "modelnet40-car_0019/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0019/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        678,
+        833,
+        613,
+        742,
+        810,
+        469,
+        774,
+        363
+      ]
+    },
+    {
+      "id": "car_0020",
+      "bundle": "modelnet40-car_0020",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0020.off",
+      "source_faces": 49141,
+      "faces": 4960,
+      "vertices": 2035,
+      "size_m": [
+        4.3,
+        1.916,
+        1.28
+      ],
+      "car_mesh": "modelnet40-car_0020/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0020/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        755,
+        400,
+        805,
+        398,
+        1068,
+        302,
+        1011,
+        304
+      ]
+    },
+    {
+      "id": "car_0022",
+      "bundle": "modelnet40-car_0022",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0022.off",
+      "source_faces": 28114,
+      "faces": 5000,
+      "vertices": 2532,
+      "size_m": [
+        4.3,
+        1.844,
+        1.173
+      ],
+      "car_mesh": "modelnet40-car_0022/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0022/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        736,
+        394,
+        771,
+        406,
+        859,
+        602,
+        759,
+        728
+      ]
+    },
+    {
+      "id": "car_0023",
+      "bundle": "modelnet40-car_0023",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0023.off",
+      "source_faces": 208262,
+      "faces": 4998,
+      "vertices": 1424,
+      "size_m": [
+        4.3,
+        2.003,
+        1.192
+      ],
+      "car_mesh": "modelnet40-car_0023/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0023/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        896,
+        324,
+        1235,
+        661,
+        1036,
+        128,
+        1324,
+        167
+      ]
+    },
+    {
+      "id": "car_0024",
+      "bundle": "modelnet40-car_0024",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0024.off",
+      "source_faces": 94092,
+      "faces": 4995,
+      "vertices": 2146,
+      "size_m": [
+        4.3,
+        1.991,
+        1.639
+      ],
+      "car_mesh": "modelnet40-car_0024/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0024/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        859,
+        465,
+        965,
+        454,
+        900,
+        364,
+        953,
+        410
+      ]
+    },
+    {
+      "id": "car_0025",
+      "bundle": "modelnet40-car_0025",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0025.off",
+      "source_faces": 5832,
+      "faces": 4338,
+      "vertices": 2248,
+      "size_m": [
+        4.3,
+        1.483,
+        1.427
+      ],
+      "car_mesh": "modelnet40-car_0025/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0025/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        988,
+        322,
+        1002,
+        323,
+        767,
+        380,
+        801,
+        343
+      ]
+    },
+    {
+      "id": "car_0026",
+      "bundle": "modelnet40-car_0026",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0026.off",
+      "source_faces": 45217,
+      "faces": 4967,
+      "vertices": 2198,
+      "size_m": [
+        4.3,
+        1.962,
+        1.103
+      ],
+      "car_mesh": "modelnet40-car_0026/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0026/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        843,
+        575,
+        857,
+        626,
+        795,
+        334,
+        801,
+        338
+      ]
+    },
+    {
+      "id": "car_0027",
+      "bundle": "modelnet40-car_0027",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0027.off",
+      "source_faces": 169742,
+      "faces": 4960,
+      "vertices": 2168,
+      "size_m": [
+        4.3,
+        2.15,
+        1.389
+      ],
+      "car_mesh": "modelnet40-car_0027/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0027/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        661,
+        563,
+        733,
+        585,
+        677,
+        683,
+        716,
+        686
+      ]
+    },
+    {
+      "id": "car_0028",
+      "bundle": "modelnet40-car_0028",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0028.off",
+      "source_faces": 49322,
+      "faces": 4998,
+      "vertices": 2289,
+      "size_m": [
+        4.3,
+        1.702,
+        1.217
+      ],
+      "car_mesh": "modelnet40-car_0028/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0028/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        938,
+        357,
+        927,
+        352,
+        1089,
+        223,
+        1005,
+        202
+      ]
+    },
+    {
+      "id": "car_0029",
+      "bundle": "modelnet40-car_0029",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0029.off",
+      "source_faces": 45417,
+      "faces": 4990,
+      "vertices": 2473,
+      "size_m": [
+        4.3,
+        1.529,
+        1.149
+      ],
+      "car_mesh": "modelnet40-car_0029/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0029/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        792,
+        443,
+        759,
+        451,
+        954,
+        426,
+        951,
+        513
+      ]
+    },
+    {
+      "id": "car_0030",
+      "bundle": "modelnet40-car_0030",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0030.off",
+      "source_faces": 53714,
+      "faces": 5000,
+      "vertices": 1928,
+      "size_m": [
+        4.3,
+        1.889,
+        1.112
+      ],
+      "car_mesh": "modelnet40-car_0030/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0030/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        854,
+        765,
+        915,
+        763,
+        629,
+        298,
+        669,
+        367
+      ]
+    },
+    {
+      "id": "car_0032",
+      "bundle": "modelnet40-car_0032",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0032.off",
+      "source_faces": 36244,
+      "faces": 4953,
+      "vertices": 2267,
+      "size_m": [
+        4.3,
+        1.897,
+        1.485
+      ],
+      "car_mesh": "modelnet40-car_0032/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0032/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        597,
+        663,
+        730,
+        695,
+        612,
+        502,
+        759,
+        496
+      ]
+    },
+    {
+      "id": "car_0033",
+      "bundle": "modelnet40-car_0033",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0033.off",
+      "source_faces": 66590,
+      "faces": 4990,
+      "vertices": 1800,
+      "size_m": [
+        4.3,
+        1.718,
+        1.184
+      ],
+      "car_mesh": "modelnet40-car_0033/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0033/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        673,
+        575,
+        700,
+        605,
+        972,
+        534,
+        947,
+        659
+      ]
+    },
+    {
+      "id": "car_0034",
+      "bundle": "modelnet40-car_0034",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0034.off",
+      "source_faces": 46678,
+      "faces": 5000,
+      "vertices": 1874,
+      "size_m": [
+        4.3,
+        2.056,
+        1.428
+      ],
+      "car_mesh": "modelnet40-car_0034/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0034/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        724,
+        549,
+        750,
+        559,
+        854,
+        469,
+        815,
+        515
+      ]
+    },
+    {
+      "id": "car_0035",
+      "bundle": "modelnet40-car_0035",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0035.off",
+      "source_faces": 17324,
+      "faces": 4997,
+      "vertices": 2292,
+      "size_m": [
+        4.3,
+        1.903,
+        1.276
+      ],
+      "car_mesh": "modelnet40-car_0035/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0035/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        844,
+        654,
+        854,
+        694,
+        748,
+        367,
+        736,
+        464
+      ]
+    },
+    {
+      "id": "car_0036",
+      "bundle": "modelnet40-car_0036",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0036.off",
+      "source_faces": 39452,
+      "faces": 5000,
+      "vertices": 2352,
+      "size_m": [
+        4.3,
+        2.007,
+        1.36
+      ],
+      "car_mesh": "modelnet40-car_0036/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0036/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        835,
+        494,
+        858,
+        488,
+        976,
+        164,
+        1074,
+        176
+      ]
+    },
+    {
+      "id": "car_0037",
+      "bundle": "modelnet40-car_0037",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0037.off",
+      "source_faces": 17592,
+      "faces": 4999,
+      "vertices": 2450,
+      "size_m": [
+        4.3,
+        1.598,
+        1.443
+      ],
+      "car_mesh": "modelnet40-car_0037/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0037/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        811,
+        435,
+        748,
+        439,
+        943,
+        376,
+        966,
+        511
+      ]
+    },
+    {
+      "id": "car_0038",
+      "bundle": "modelnet40-car_0038",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0038.off",
+      "source_faces": 48043,
+      "faces": 5000,
+      "vertices": 1972,
+      "size_m": [
+        4.3,
+        1.762,
+        1.29
+      ],
+      "car_mesh": "modelnet40-car_0038/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0038/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        833,
+        561,
+        827,
+        560,
+        730,
+        496,
+        727,
+        539
+      ]
+    },
+    {
+      "id": "car_0039",
+      "bundle": "modelnet40-car_0039",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0039.off",
+      "source_faces": 54221,
+      "faces": 4998,
+      "vertices": 2250,
+      "size_m": [
+        4.3,
+        2.243,
+        1.664
+      ],
+      "car_mesh": "modelnet40-car_0039/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0039/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        766,
+        634,
+        742,
+        647,
+        688,
+        553,
+        805,
+        463
+      ]
+    },
+    {
+      "id": "car_0040",
+      "bundle": "modelnet40-car_0040",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0040.off",
+      "source_faces": 6170,
+      "faces": 4956,
+      "vertices": 2582,
+      "size_m": [
+        4.3,
+        1.638,
+        1.362
+      ],
+      "car_mesh": "modelnet40-car_0040/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0040/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        647,
+        467,
+        650,
+        471,
+        757,
+        626,
+        753,
+        625
+      ]
+    },
+    {
+      "id": "car_0041",
+      "bundle": "modelnet40-car_0041",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0041.off",
+      "source_faces": 71521,
+      "faces": 4994,
+      "vertices": 2174,
+      "size_m": [
+        4.3,
+        1.613,
+        1.2
+      ],
+      "car_mesh": "modelnet40-car_0041/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0041/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        707,
+        387,
+        806,
+        389,
+        979,
+        464,
+        997,
+        583
+      ]
+    },
+    {
+      "id": "car_0042",
+      "bundle": "modelnet40-car_0042",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0042.off",
+      "source_faces": 6068,
+      "faces": 3005,
+      "vertices": 1585,
+      "size_m": [
+        4.3,
+        1.864,
+        1.379
+      ],
+      "car_mesh": "modelnet40-car_0042/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0042/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        124,
+        134,
+        121,
+        87,
+        1698,
+        108,
+        670,
+        107
+      ]
+    },
+    {
+      "id": "car_0043",
+      "bundle": "modelnet40-car_0043",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0043.off",
+      "source_faces": 32522,
+      "faces": 4986,
+      "vertices": 2233,
+      "size_m": [
+        4.3,
+        2.139,
+        1.186
+      ],
+      "car_mesh": "modelnet40-car_0043/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0043/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        801,
+        690,
+        796,
+        679,
+        757,
+        445,
+        618,
+        433
+      ]
+    },
+    {
+      "id": "car_0044",
+      "bundle": "modelnet40-car_0044",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0044.off",
+      "source_faces": 54516,
+      "faces": 5000,
+      "vertices": 2025,
+      "size_m": [
+        4.3,
+        1.712,
+        1.122
+      ],
+      "car_mesh": "modelnet40-car_0044/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0044/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        721,
+        657,
+        739,
+        653,
+        601,
+        586,
+        712,
+        691
+      ]
+    },
+    {
+      "id": "car_0045",
+      "bundle": "modelnet40-car_0045",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0045.off",
+      "source_faces": 29266,
+      "faces": 4999,
+      "vertices": 2042,
+      "size_m": [
+        4.3,
+        2.066,
+        1.128
+      ],
+      "car_mesh": "modelnet40-car_0045/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0045/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        817,
+        693,
+        819,
+        694,
+        768,
+        295,
+        791,
+        328
+      ]
+    },
+    {
+      "id": "car_0046",
+      "bundle": "modelnet40-car_0046",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0046.off",
+      "source_faces": 12138,
+      "faces": 4998,
+      "vertices": 2729,
+      "size_m": [
+        4.3,
+        1.726,
+        1.13
+      ],
+      "car_mesh": "modelnet40-car_0046/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0046/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        737,
+        680,
+        489,
+        566,
+        1094,
+        327,
+        965,
+        425
+      ]
+    },
+    {
+      "id": "car_0047",
+      "bundle": "modelnet40-car_0047",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0047.off",
+      "source_faces": 18741,
+      "faces": 5000,
+      "vertices": 2447,
+      "size_m": [
+        4.3,
+        1.966,
+        1.181
+      ],
+      "car_mesh": "modelnet40-car_0047/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0047/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        566,
+        775,
+        569,
+        824,
+        577,
+        591,
+        709,
+        637
+      ]
+    },
+    {
+      "id": "car_0048",
+      "bundle": "modelnet40-car_0048",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0048.off",
+      "source_faces": 25290,
+      "faces": 4964,
+      "vertices": 2196,
+      "size_m": [
+        4.3,
+        2.047,
+        1.57
+      ],
+      "car_mesh": "modelnet40-car_0048/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0048/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        804,
+        498,
+        736,
+        523,
+        921,
+        422,
+        964,
+        426
+      ]
+    },
+    {
+      "id": "car_0049",
+      "bundle": "modelnet40-car_0049",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0049.off",
+      "source_faces": 77208,
+      "faces": 4997,
+      "vertices": 2410,
+      "size_m": [
+        4.3,
+        1.829,
+        1.404
+      ],
+      "car_mesh": "modelnet40-car_0049/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0049/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        614,
+        746,
+        619,
+        763,
+        735,
+        491,
+        633,
+        562
+      ]
+    },
+    {
+      "id": "car_0050",
+      "bundle": "modelnet40-car_0050",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0050.off",
+      "source_faces": 69415,
+      "faces": 4998,
+      "vertices": 2126,
+      "size_m": [
+        4.3,
+        1.784,
+        1.417
+      ],
+      "car_mesh": "modelnet40-car_0050/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0050/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        995,
+        369,
+        989,
+        365,
+        1013,
+        408,
+        1059,
+        340
+      ]
+    },
+    {
+      "id": "car_0051",
+      "bundle": "modelnet40-car_0051",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0051.off",
+      "source_faces": 103132,
+      "faces": 4997,
+      "vertices": 1940,
+      "size_m": [
+        4.3,
+        2.743,
+        1.945
+      ],
+      "car_mesh": "modelnet40-car_0051/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0051/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        1280,
+        214,
+        1372,
+        215,
+        841,
+        114,
+        971,
+        195
+      ]
+    },
+    {
+      "id": "car_0052",
+      "bundle": "modelnet40-car_0052",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0052.off",
+      "source_faces": 47360,
+      "faces": 4984,
+      "vertices": 2229,
+      "size_m": [
+        4.3,
+        1.593,
+        1.353
+      ],
+      "car_mesh": "modelnet40-car_0052/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0052/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        872,
+        279,
+        838,
+        271,
+        918,
+        429,
+        931,
+        645
+      ]
+    },
+    {
+      "id": "car_0053",
+      "bundle": "modelnet40-car_0053",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0053.off",
+      "source_faces": 54799,
+      "faces": 4999,
+      "vertices": 2317,
+      "size_m": [
+        4.3,
+        1.711,
+        1.264
+      ],
+      "car_mesh": "modelnet40-car_0053/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0053/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        557,
+        719,
+        639,
+        669,
+        707,
+        493,
+        832,
+        638
+      ]
+    },
+    {
+      "id": "car_0054",
+      "bundle": "modelnet40-car_0054",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0054.off",
+      "source_faces": 189373,
+      "faces": 4999,
+      "vertices": 2366,
+      "size_m": [
+        4.3,
+        1.582,
+        1.224
+      ],
+      "car_mesh": "modelnet40-car_0054/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0054/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        709,
+        553,
+        838,
+        556,
+        829,
+        291,
+        966,
+        456
+      ]
+    },
+    {
+      "id": "car_0056",
+      "bundle": "modelnet40-car_0056",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0056.off",
+      "source_faces": 46719,
+      "faces": 4999,
+      "vertices": 2071,
+      "size_m": [
+        4.3,
+        1.84,
+        1.302
+      ],
+      "car_mesh": "modelnet40-car_0056/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0056/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        848,
+        470,
+        831,
+        468,
+        846,
+        393,
+        885,
+        395
+      ]
+    },
+    {
+      "id": "car_0057",
+      "bundle": "modelnet40-car_0057",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0057.off",
+      "source_faces": 91218,
+      "faces": 5000,
+      "vertices": 1925,
+      "size_m": [
+        4.3,
+        1.606,
+        1.111
+      ],
+      "car_mesh": "modelnet40-car_0057/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0057/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        746,
+        551,
+        798,
+        598,
+        880,
+        470,
+        1009,
+        540
+      ]
+    },
+    {
+      "id": "car_0058",
+      "bundle": "modelnet40-car_0058",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0058.off",
+      "source_faces": 37414,
+      "faces": 4992,
+      "vertices": 2007,
+      "size_m": [
+        4.3,
+        1.862,
+        1.294
+      ],
+      "car_mesh": "modelnet40-car_0058/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0058/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        711,
+        490,
+        813,
+        544,
+        660,
+        606,
+        759,
+        654
+      ]
+    },
+    {
+      "id": "car_0059",
+      "bundle": "modelnet40-car_0059",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0059.off",
+      "source_faces": 73100,
+      "faces": 5000,
+      "vertices": 1758,
+      "size_m": [
+        4.3,
+        1.891,
+        1.394
+      ],
+      "car_mesh": "modelnet40-car_0059/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0059/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        817,
+        550,
+        677,
+        538,
+        1109,
+        578,
+        972,
+        571
+      ]
+    },
+    {
+      "id": "car_0060",
+      "bundle": "modelnet40-car_0060",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0060.off",
+      "source_faces": 43192,
+      "faces": 4951,
+      "vertices": 2198,
+      "size_m": [
+        4.3,
+        1.879,
+        1.752
+      ],
+      "car_mesh": "modelnet40-car_0060/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0060/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        921,
+        297,
+        916,
+        301,
+        834,
+        417,
+        1044,
+        402
+      ]
+    },
+    {
+      "id": "car_0061",
+      "bundle": "modelnet40-car_0061",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0061.off",
+      "source_faces": 70548,
+      "faces": 5000,
+      "vertices": 1989,
+      "size_m": [
+        4.3,
+        1.959,
+        1.107
+      ],
+      "car_mesh": "modelnet40-car_0061/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0061/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        765,
+        623,
+        706,
+        633,
+        944,
+        409,
+        766,
+        496
+      ]
+    },
+    {
+      "id": "car_0062",
+      "bundle": "modelnet40-car_0062",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0062.off",
+      "source_faces": 10254,
+      "faces": 4982,
+      "vertices": 2769,
+      "size_m": [
+        4.3,
+        1.933,
+        1.309
+      ],
+      "car_mesh": "modelnet40-car_0062/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0062/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        554,
+        535,
+        504,
+        584,
+        889,
+        596,
+        849,
+        602
+      ]
+    },
+    {
+      "id": "car_0063",
+      "bundle": "modelnet40-car_0063",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0063.off",
+      "source_faces": 22034,
+      "faces": 4999,
+      "vertices": 2530,
+      "size_m": [
+        4.3,
+        2.039,
+        1.601
+      ],
+      "car_mesh": "modelnet40-car_0063/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0063/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        761,
+        613,
+        686,
+        602,
+        780,
+        426,
+        742,
+        733
+      ]
+    },
+    {
+      "id": "car_0064",
+      "bundle": "modelnet40-car_0064",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0064.off",
+      "source_faces": 32653,
+      "faces": 4950,
+      "vertices": 2263,
+      "size_m": [
+        4.3,
+        1.858,
+        1.674
+      ],
+      "car_mesh": "modelnet40-car_0064/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0064/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        549,
+        723,
+        650,
+        679,
+        599,
+        633,
+        699,
+        572
+      ]
+    },
+    {
+      "id": "car_0065",
+      "bundle": "modelnet40-car_0065",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0065.off",
+      "source_faces": 68423,
+      "faces": 4992,
+      "vertices": 2046,
+      "size_m": [
+        4.3,
+        1.989,
+        1.4
+      ],
+      "car_mesh": "modelnet40-car_0065/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0065/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        801,
+        579,
+        798,
+        570,
+        911,
+        375,
+        861,
+        434
+      ]
+    },
+    {
+      "id": "car_0066",
+      "bundle": "modelnet40-car_0066",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0066.off",
+      "source_faces": 234144,
+      "faces": 4999,
+      "vertices": 2139,
+      "size_m": [
+        4.3,
+        1.988,
+        1.73
+      ],
+      "car_mesh": "modelnet40-car_0066/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0066/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        804,
+        599,
+        790,
+        554,
+        885,
+        390,
+        796,
+        430
+      ]
+    },
+    {
+      "id": "car_0067",
+      "bundle": "modelnet40-car_0067",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0067.off",
+      "source_faces": 55548,
+      "faces": 4968,
+      "vertices": 2179,
+      "size_m": [
+        4.3,
+        1.711,
+        1.191
+      ],
+      "car_mesh": "modelnet40-car_0067/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0067/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        757,
+        445,
+        746,
+        424,
+        792,
+        579,
+        745,
+        705
+      ]
+    },
+    {
+      "id": "car_0068",
+      "bundle": "modelnet40-car_0068",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0068.off",
+      "source_faces": 14878,
+      "faces": 5000,
+      "vertices": 2730,
+      "size_m": [
+        4.3,
+        1.638,
+        1.286
+      ],
+      "car_mesh": "modelnet40-car_0068/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0068/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        717,
+        347,
+        764,
+        352,
+        661,
+        775,
+        678,
+        899
+      ]
+    },
+    {
+      "id": "car_0069",
+      "bundle": "modelnet40-car_0069",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0069.off",
+      "source_faces": 1890,
+      "faces": 1890,
+      "vertices": 2621,
+      "size_m": [
+        4.3,
+        1.827,
+        1.274
+      ],
+      "car_mesh": "modelnet40-car_0069/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0069/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        275,
+        152,
+        327,
+        152,
+        347,
+        168,
+        336,
+        160
+      ]
+    },
+    {
+      "id": "car_0071",
+      "bundle": "modelnet40-car_0071",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0071.off",
+      "source_faces": 41033,
+      "faces": 4996,
+      "vertices": 2313,
+      "size_m": [
+        4.3,
+        1.831,
+        1.148
+      ],
+      "car_mesh": "modelnet40-car_0071/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0071/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        744,
+        686,
+        701,
+        732,
+        648,
+        554,
+        606,
+        500
+      ]
+    },
+    {
+      "id": "car_0072",
+      "bundle": "modelnet40-car_0072",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0072.off",
+      "source_faces": 40875,
+      "faces": 5000,
+      "vertices": 1559,
+      "size_m": [
+        4.3,
+        2.177,
+        2.165
+      ],
+      "car_mesh": "modelnet40-car_0072/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0072/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        631,
+        735,
+        627,
+        724,
+        685,
+        659,
+        677,
+        661
+      ]
+    },
+    {
+      "id": "car_0073",
+      "bundle": "modelnet40-car_0073",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0073.off",
+      "source_faces": 33502,
+      "faces": 4996,
+      "vertices": 2244,
+      "size_m": [
+        4.3,
+        1.939,
+        1.093
+      ],
+      "car_mesh": "modelnet40-car_0073/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0073/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        726,
+        859,
+        669,
+        874,
+        673,
+        387,
+        651,
+        459
+      ]
+    },
+    {
+      "id": "car_0075",
+      "bundle": "modelnet40-car_0075",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0075.off",
+      "source_faces": 128951,
+      "faces": 4925,
+      "vertices": 1949,
+      "size_m": [
+        4.3,
+        2.03,
+        1.231
+      ],
+      "car_mesh": "modelnet40-car_0075/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0075/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        714,
+        1065,
+        735,
+        1018,
+        734,
+        226,
+        699,
+        226
+      ]
+    },
+    {
+      "id": "car_0076",
+      "bundle": "modelnet40-car_0076",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0076.off",
+      "source_faces": 26332,
+      "faces": 4996,
+      "vertices": 2017,
+      "size_m": [
+        4.3,
+        1.912,
+        1.324
+      ],
+      "car_mesh": "modelnet40-car_0076/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0076/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        958,
+        323,
+        990,
+        366,
+        1115,
+        233,
+        962,
+        210
+      ]
+    },
+    {
+      "id": "car_0077",
+      "bundle": "modelnet40-car_0077",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0077.off",
+      "source_faces": 34222,
+      "faces": 4996,
+      "vertices": 2374,
+      "size_m": [
+        4.3,
+        1.912,
+        1.545
+      ],
+      "car_mesh": "modelnet40-car_0077/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0077/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        783,
+        539,
+        779,
+        524,
+        972,
+        322,
+        908,
+        397
+      ]
+    },
+    {
+      "id": "car_0078",
+      "bundle": "modelnet40-car_0078",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0078.off",
+      "source_faces": 99112,
+      "faces": 4931,
+      "vertices": 2167,
+      "size_m": [
+        4.3,
+        2.064,
+        1.149
+      ],
+      "car_mesh": "modelnet40-car_0078/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0078/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        619,
+        688,
+        705,
+        665,
+        826,
+        421,
+        811,
+        393
+      ]
+    },
+    {
+      "id": "car_0079",
+      "bundle": "modelnet40-car_0079",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0079.off",
+      "source_faces": 2062,
+      "faces": 2062,
+      "vertices": 924,
+      "size_m": [
+        4.3,
+        1.512,
+        1.279
+      ],
+      "car_mesh": "modelnet40-car_0079/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0079/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        404,
+        143,
+        404,
+        150,
+        398,
+        108,
+        396,
+        122
+      ]
+    },
+    {
+      "id": "car_0081",
+      "bundle": "modelnet40-car_0081",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0081.off",
+      "source_faces": 95552,
+      "faces": 4955,
+      "vertices": 2112,
+      "size_m": [
+        4.3,
+        1.713,
+        1.341
+      ],
+      "car_mesh": "modelnet40-car_0081/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0081/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        903,
+        295,
+        942,
+        277,
+        1025,
+        296,
+        1046,
+        298
+      ]
+    },
+    {
+      "id": "car_0082",
+      "bundle": "modelnet40-car_0082",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0082.off",
+      "source_faces": 31860,
+      "faces": 4955,
+      "vertices": 2265,
+      "size_m": [
+        4.3,
+        1.968,
+        1.142
+      ],
+      "car_mesh": "modelnet40-car_0082/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0082/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        708,
+        771,
+        640,
+        747,
+        696,
+        370,
+        680,
+        376
+      ]
+    },
+    {
+      "id": "car_0084",
+      "bundle": "modelnet40-car_0084",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0084.off",
+      "source_faces": 37032,
+      "faces": 5000,
+      "vertices": 2241,
+      "size_m": [
+        4.3,
+        1.598,
+        1.225
+      ],
+      "car_mesh": "modelnet40-car_0084/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0084/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        599,
+        420,
+        668,
+        441,
+        614,
+        218,
+        1354,
+        980
+      ]
+    },
+    {
+      "id": "car_0085",
+      "bundle": "modelnet40-car_0085",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0085.off",
+      "source_faces": 18235,
+      "faces": 4999,
+      "vertices": 2323,
+      "size_m": [
+        4.3,
+        1.949,
+        1.078
+      ],
+      "car_mesh": "modelnet40-car_0085/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0085/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        817,
+        624,
+        880,
+        645,
+        718,
+        378,
+        697,
+        411
+      ]
+    },
+    {
+      "id": "car_0086",
+      "bundle": "modelnet40-car_0086",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0086.off",
+      "source_faces": 133613,
+      "faces": 4895,
+      "vertices": 2162,
+      "size_m": [
+        4.3,
+        1.908,
+        1.415
+      ],
+      "car_mesh": "modelnet40-car_0086/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0086/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        640,
+        648,
+        653,
+        649,
+        721,
+        450,
+        738,
+        449
+      ]
+    },
+    {
+      "id": "car_0087",
+      "bundle": "modelnet40-car_0087",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0087.off",
+      "source_faces": 80181,
+      "faces": 4992,
+      "vertices": 1895,
+      "size_m": [
+        4.3,
+        1.867,
+        1.361
+      ],
+      "car_mesh": "modelnet40-car_0087/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0087/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        667,
+        476,
+        851,
+        469,
+        890,
+        445,
+        985,
+        479
+      ]
+    },
+    {
+      "id": "car_0088",
+      "bundle": "modelnet40-car_0088",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0088.off",
+      "source_faces": 17265,
+      "faces": 4995,
+      "vertices": 2396,
+      "size_m": [
+        4.3,
+        1.575,
+        1.026
+      ],
+      "car_mesh": "modelnet40-car_0088/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0088/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        738,
+        494,
+        652,
+        411,
+        1016,
+        441,
+        1016,
+        604
+      ]
+    },
+    {
+      "id": "car_0089",
+      "bundle": "modelnet40-car_0089",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0089.off",
+      "source_faces": 8100,
+      "faces": 4992,
+      "vertices": 2604,
+      "size_m": [
+        4.3,
+        2.129,
+        1.617
+      ],
+      "car_mesh": "modelnet40-car_0089/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0089/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        883,
+        470,
+        813,
+        462,
+        957,
+        277,
+        909,
+        279
+      ]
+    },
+    {
+      "id": "car_0090",
+      "bundle": "modelnet40-car_0090",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0090.off",
+      "source_faces": 99528,
+      "faces": 5000,
+      "vertices": 2502,
+      "size_m": [
+        4.3,
+        1.585,
+        1.628
+      ],
+      "car_mesh": "modelnet40-car_0090/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0090/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        937,
+        406,
+        835,
+        408,
+        816,
+        506,
+        750,
+        499
+      ]
+    },
+    {
+      "id": "car_0091",
+      "bundle": "modelnet40-car_0091",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0091.off",
+      "source_faces": 128456,
+      "faces": 4999,
+      "vertices": 2004,
+      "size_m": [
+        4.3,
+        1.825,
+        1.329
+      ],
+      "car_mesh": "modelnet40-car_0091/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0091/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        893,
+        374,
+        869,
+        378,
+        926,
+        422,
+        882,
+        424
+      ]
+    },
+    {
+      "id": "car_0092",
+      "bundle": "modelnet40-car_0092",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0092.off",
+      "source_faces": 80160,
+      "faces": 4996,
+      "vertices": 2021,
+      "size_m": [
+        4.3,
+        1.969,
+        1.062
+      ],
+      "car_mesh": "modelnet40-car_0092/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0092/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        778,
+        801,
+        738,
+        751,
+        675,
+        486,
+        692,
+        589
+      ]
+    },
+    {
+      "id": "car_0093",
+      "bundle": "modelnet40-car_0093",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0093.off",
+      "source_faces": 12318,
+      "faces": 4993,
+      "vertices": 2649,
+      "size_m": [
+        4.3,
+        1.82,
+        1.288
+      ],
+      "car_mesh": "modelnet40-car_0093/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0093/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        834,
+        493,
+        825,
+        493,
+        843,
+        344,
+        839,
+        482
+      ]
+    },
+    {
+      "id": "car_0094",
+      "bundle": "modelnet40-car_0094",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0094.off",
+      "source_faces": 76671,
+      "faces": 4997,
+      "vertices": 1997,
+      "size_m": [
+        4.3,
+        1.911,
+        1.203
+      ],
+      "car_mesh": "modelnet40-car_0094/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0094/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        736,
+        471,
+        690,
+        464,
+        903,
+        526,
+        861,
+        503
+      ]
+    },
+    {
+      "id": "car_0095",
+      "bundle": "modelnet40-car_0095",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0095.off",
+      "source_faces": 122572,
+      "faces": 4928,
+      "vertices": 2066,
+      "size_m": [
+        4.3,
+        2.018,
+        1.608
+      ],
+      "car_mesh": "modelnet40-car_0095/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0095/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        733,
+        509,
+        708,
+        497,
+        995,
+        376,
+        983,
+        364
+      ]
+    },
+    {
+      "id": "car_0096",
+      "bundle": "modelnet40-car_0096",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0096.off",
+      "source_faces": 13772,
+      "faces": 4983,
+      "vertices": 2495,
+      "size_m": [
+        4.3,
+        1.632,
+        1.574
+      ],
+      "car_mesh": "modelnet40-car_0096/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0096/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        605,
+        508,
+        612,
+        516,
+        775,
+        513,
+        878,
+        784
+      ]
+    },
+    {
+      "id": "car_0097",
+      "bundle": "modelnet40-car_0097",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0097.off",
+      "source_faces": 22662,
+      "faces": 4974,
+      "vertices": 2173,
+      "size_m": [
+        4.3,
+        1.952,
+        1.358
+      ],
+      "car_mesh": "modelnet40-car_0097/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0097/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        842,
+        664,
+        909,
+        655,
+        658,
+        408,
+        692,
+        443
+      ]
+    },
+    {
+      "id": "car_0099",
+      "bundle": "modelnet40-car_0099",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0099.off",
+      "source_faces": 105264,
+      "faces": 4996,
+      "vertices": 2122,
+      "size_m": [
+        4.3,
+        1.943,
+        1.4
+      ],
+      "car_mesh": "modelnet40-car_0099/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0099/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        675,
+        548,
+        849,
+        580,
+        810,
+        409,
+        858,
+        435
+      ]
+    },
+    {
+      "id": "car_0101",
+      "bundle": "modelnet40-car_0101",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0101.off",
+      "source_faces": 43309,
+      "faces": 4997,
+      "vertices": 2245,
+      "size_m": [
+        4.3,
+        1.886,
+        1.433
+      ],
+      "car_mesh": "modelnet40-car_0101/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0101/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        739,
+        696,
+        686,
+        703,
+        841,
+        364,
+        692,
+        442
+      ]
+    },
+    {
+      "id": "car_0102",
+      "bundle": "modelnet40-car_0102",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0102.off",
+      "source_faces": 3248,
+      "faces": 3248,
+      "vertices": 4285,
+      "size_m": [
+        4.3,
+        1.86,
+        1.225
+      ],
+      "car_mesh": "modelnet40-car_0102/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0102/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        274,
+        569,
+        339,
+        995,
+        288,
+        171,
+        295,
+        371
+      ]
+    },
+    {
+      "id": "car_0103",
+      "bundle": "modelnet40-car_0103",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0103.off",
+      "source_faces": 19099,
+      "faces": 4999,
+      "vertices": 2495,
+      "size_m": [
+        4.3,
+        1.976,
+        1.576
+      ],
+      "car_mesh": "modelnet40-car_0103/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0103/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        712,
+        529,
+        738,
+        523,
+        846,
+        375,
+        888,
+        591
+      ]
+    },
+    {
+      "id": "car_0104",
+      "bundle": "modelnet40-car_0104",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0104.off",
+      "source_faces": 242245,
+      "faces": 4995,
+      "vertices": 2124,
+      "size_m": [
+        4.3,
+        1.785,
+        1.364
+      ],
+      "car_mesh": "modelnet40-car_0104/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0104/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        918,
+        527,
+        890,
+        514,
+        869,
+        318,
+        881,
+        404
+      ]
+    },
+    {
+      "id": "car_0105",
+      "bundle": "modelnet40-car_0105",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0105.off",
+      "source_faces": 1218,
+      "faces": 1218,
+      "vertices": 3338,
+      "size_m": [
+        4.3,
+        2.01,
+        1.459
+      ],
+      "car_mesh": "modelnet40-car_0105/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0105/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        164,
+        99,
+        164,
+        99,
+        200,
+        146,
+        200,
+        146
+      ]
+    },
+    {
+      "id": "car_0106",
+      "bundle": "modelnet40-car_0106",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0106.off",
+      "source_faces": 51288,
+      "faces": 5000,
+      "vertices": 2409,
+      "size_m": [
+        4.3,
+        1.8,
+        1.332
+      ],
+      "car_mesh": "modelnet40-car_0106/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0106/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        635,
+        765,
+        569,
+        760,
+        671,
+        503,
+        679,
+        571
+      ]
+    },
+    {
+      "id": "car_0107",
+      "bundle": "modelnet40-car_0107",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0107.off",
+      "source_faces": 68618,
+      "faces": 4952,
+      "vertices": 2107,
+      "size_m": [
+        4.3,
+        2.094,
+        1.742
+      ],
+      "car_mesh": "modelnet40-car_0107/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0107/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        864,
+        430,
+        880,
+        441,
+        869,
+        370,
+        859,
+        349
+      ]
+    },
+    {
+      "id": "car_0108",
+      "bundle": "modelnet40-car_0108",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0108.off",
+      "source_faces": 48849,
+      "faces": 4998,
+      "vertices": 2187,
+      "size_m": [
+        4.3,
+        2.088,
+        1.404
+      ],
+      "car_mesh": "modelnet40-car_0108/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0108/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        769,
+        602,
+        728,
+        556,
+        799,
+        465,
+        717,
+        586
+      ]
+    },
+    {
+      "id": "car_0110",
+      "bundle": "modelnet40-car_0110",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0110.off",
+      "source_faces": 19702,
+      "faces": 4998,
+      "vertices": 2560,
+      "size_m": [
+        4.3,
+        1.824,
+        1.369
+      ],
+      "car_mesh": "modelnet40-car_0110/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0110/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        874,
+        523,
+        710,
+        493,
+        950,
+        474,
+        850,
+        344
+      ]
+    },
+    {
+      "id": "car_0111",
+      "bundle": "modelnet40-car_0111",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0111.off",
+      "source_faces": 58665,
+      "faces": 4983,
+      "vertices": 2071,
+      "size_m": [
+        4.3,
+        1.741,
+        1.281
+      ],
+      "car_mesh": "modelnet40-car_0111/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0111/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        852,
+        443,
+        895,
+        418,
+        908,
+        302,
+        971,
+        296
+      ]
+    },
+    {
+      "id": "car_0112",
+      "bundle": "modelnet40-car_0112",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0112.off",
+      "source_faces": 51415,
+      "faces": 4999,
+      "vertices": 2162,
+      "size_m": [
+        4.3,
+        1.718,
+        1.234
+      ],
+      "car_mesh": "modelnet40-car_0112/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0112/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        785,
+        492,
+        691,
+        478,
+        983,
+        345,
+        970,
+        414
+      ]
+    },
+    {
+      "id": "car_0113",
+      "bundle": "modelnet40-car_0113",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0113.off",
+      "source_faces": 193052,
+      "faces": 4994,
+      "vertices": 2287,
+      "size_m": [
+        4.3,
+        1.849,
+        1.124
+      ],
+      "car_mesh": "modelnet40-car_0113/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0113/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        570,
+        705,
+        755,
+        723,
+        587,
+        533,
+        754,
+        552
+      ]
+    },
+    {
+      "id": "car_0114",
+      "bundle": "modelnet40-car_0114",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0114.off",
+      "source_faces": 19868,
+      "faces": 4996,
+      "vertices": 2398,
+      "size_m": [
+        4.3,
+        1.668,
+        1.217
+      ],
+      "car_mesh": "modelnet40-car_0114/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0114/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        757,
+        464,
+        884,
+        460,
+        830,
+        472,
+        817,
+        589
+      ]
+    },
+    {
+      "id": "car_0115",
+      "bundle": "modelnet40-car_0115",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0115.off",
+      "source_faces": 79844,
+      "faces": 5000,
+      "vertices": 1912,
+      "size_m": [
+        4.3,
+        1.916,
+        1.43
+      ],
+      "car_mesh": "modelnet40-car_0115/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0115/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        950,
+        545,
+        1015,
+        559,
+        800,
+        333,
+        786,
+        417
+      ]
+    },
+    {
+      "id": "car_0116",
+      "bundle": "modelnet40-car_0116",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0116.off",
+      "source_faces": 34220,
+      "faces": 4999,
+      "vertices": 2175,
+      "size_m": [
+        4.3,
+        2.115,
+        1.625
+      ],
+      "car_mesh": "modelnet40-car_0116/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0116/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        781,
+        535,
+        590,
+        484,
+        989,
+        430,
+        849,
+        429
+      ]
+    },
+    {
+      "id": "car_0117",
+      "bundle": "modelnet40-car_0117",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0117.off",
+      "source_faces": 48078,
+      "faces": 4999,
+      "vertices": 2243,
+      "size_m": [
+        4.3,
+        1.797,
+        1.425
+      ],
+      "car_mesh": "modelnet40-car_0117/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0117/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        796,
+        489,
+        781,
+        498,
+        771,
+        485,
+        756,
+        535
+      ]
+    },
+    {
+      "id": "car_0118",
+      "bundle": "modelnet40-car_0118",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0118.off",
+      "source_faces": 210709,
+      "faces": 4993,
+      "vertices": 2211,
+      "size_m": [
+        4.3,
+        1.725,
+        1.321
+      ],
+      "car_mesh": "modelnet40-car_0118/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0118/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        787,
+        660,
+        841,
+        690,
+        707,
+        365,
+        688,
+        381
+      ]
+    },
+    {
+      "id": "car_0119",
+      "bundle": "modelnet40-car_0119",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0119.off",
+      "source_faces": 2200,
+      "faces": 2200,
+      "vertices": 2906,
+      "size_m": [
+        4.3,
+        1.765,
+        1.343
+      ],
+      "car_mesh": "modelnet40-car_0119/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0119/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        343,
+        178,
+        359,
+        163,
+        401,
+        173,
+        425,
+        166
+      ]
+    },
+    {
+      "id": "car_0120",
+      "bundle": "modelnet40-car_0120",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0120.off",
+      "source_faces": 22575,
+      "faces": 4970,
+      "vertices": 2230,
+      "size_m": [
+        4.3,
+        1.602,
+        1.229
+      ],
+      "car_mesh": "modelnet40-car_0120/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0120/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        793,
+        566,
+        745,
+        556,
+        822,
+        487,
+        832,
+        480
+      ]
+    },
+    {
+      "id": "car_0121",
+      "bundle": "modelnet40-car_0121",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0121.off",
+      "source_faces": 59887,
+      "faces": 5000,
+      "vertices": 2111,
+      "size_m": [
+        4.3,
+        1.807,
+        1.266
+      ],
+      "car_mesh": "modelnet40-car_0121/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0121/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        757,
+        486,
+        710,
+        530,
+        934,
+        585,
+        859,
+        636
+      ]
+    },
+    {
+      "id": "car_0122",
+      "bundle": "modelnet40-car_0122",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0122.off",
+      "source_faces": 81743,
+      "faces": 4993,
+      "vertices": 2050,
+      "size_m": [
+        4.3,
+        2.178,
+        1.222
+      ],
+      "car_mesh": "modelnet40-car_0122/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0122/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        640,
+        639,
+        780,
+        659,
+        699,
+        456,
+        839,
+        541
+      ]
+    },
+    {
+      "id": "car_0123",
+      "bundle": "modelnet40-car_0123",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0123.off",
+      "source_faces": 87982,
+      "faces": 5000,
+      "vertices": 2333,
+      "size_m": [
+        4.3,
+        1.937,
+        1.649
+      ],
+      "car_mesh": "modelnet40-car_0123/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0123/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        735,
+        691,
+        679,
+        571,
+        690,
+        462,
+        688,
+        552
+      ]
+    },
+    {
+      "id": "car_0124",
+      "bundle": "modelnet40-car_0124",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0124.off",
+      "source_faces": 139504,
+      "faces": 4969,
+      "vertices": 2133,
+      "size_m": [
+        4.3,
+        1.67,
+        1.47
+      ],
+      "car_mesh": "modelnet40-car_0124/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0124/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        918,
+        303,
+        865,
+        295,
+        1025,
+        371,
+        966,
+        377
+      ]
+    },
+    {
+      "id": "car_0125",
+      "bundle": "modelnet40-car_0125",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0125.off",
+      "source_faces": 81795,
+      "faces": 4977,
+      "vertices": 2231,
+      "size_m": [
+        4.3,
+        1.838,
+        1.237
+      ],
+      "car_mesh": "modelnet40-car_0125/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0125/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        931,
+        485,
+        944,
+        483,
+        769,
+        367,
+        763,
+        541
+      ]
+    },
+    {
+      "id": "car_0126",
+      "bundle": "modelnet40-car_0126",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0126.off",
+      "source_faces": 19493,
+      "faces": 4995,
+      "vertices": 2446,
+      "size_m": [
+        4.3,
+        2.964,
+        2.698
+      ],
+      "car_mesh": "modelnet40-car_0126/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0126/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        815,
+        455,
+        798,
+        460,
+        887,
+        276,
+        929,
+        437
+      ]
+    },
+    {
+      "id": "car_0127",
+      "bundle": "modelnet40-car_0127",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0127.off",
+      "source_faces": 4330,
+      "faces": 4330,
+      "vertices": 2424,
+      "size_m": [
+        4.3,
+        1.684,
+        1.319
+      ],
+      "car_mesh": "modelnet40-car_0127/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0127/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        534,
+        530,
+        532,
+        530,
+        717,
+        351,
+        739,
+        480
+      ]
+    },
+    {
+      "id": "car_0128",
+      "bundle": "modelnet40-car_0128",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0128.off",
+      "source_faces": 18752,
+      "faces": 4994,
+      "vertices": 2444,
+      "size_m": [
+        4.3,
+        1.965,
+        1.181
+      ],
+      "car_mesh": "modelnet40-car_0128/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0128/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        573,
+        776,
+        581,
+        817,
+        576,
+        588,
+        697,
+        632
+      ]
+    },
+    {
+      "id": "car_0129",
+      "bundle": "modelnet40-car_0129",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0129.off",
+      "source_faces": 58715,
+      "faces": 4991,
+      "vertices": 2012,
+      "size_m": [
+        4.3,
+        1.509,
+        1.18
+      ],
+      "car_mesh": "modelnet40-car_0129/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0129/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        897,
+        572,
+        870,
+        566,
+        841,
+        415,
+        847,
+        416
+      ]
+    },
+    {
+      "id": "car_0130",
+      "bundle": "modelnet40-car_0130",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0130.off",
+      "source_faces": 70734,
+      "faces": 4999,
+      "vertices": 2188,
+      "size_m": [
+        4.3,
+        1.604,
+        1.611
+      ],
+      "car_mesh": "modelnet40-car_0130/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0130/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        986,
+        327,
+        1007,
+        334,
+        1126,
+        152,
+        1239,
+        163
+      ]
+    },
+    {
+      "id": "car_0131",
+      "bundle": "modelnet40-car_0131",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0131.off",
+      "source_faces": 60274,
+      "faces": 4983,
+      "vertices": 2321,
+      "size_m": [
+        4.3,
+        2.013,
+        1.136
+      ],
+      "car_mesh": "modelnet40-car_0131/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0131/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        646,
+        612,
+        760,
+        655,
+        793,
+        416,
+        826,
+        411
+      ]
+    },
+    {
+      "id": "car_0132",
+      "bundle": "modelnet40-car_0132",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0132.off",
+      "source_faces": 87983,
+      "faces": 5000,
+      "vertices": 2124,
+      "size_m": [
+        4.3,
+        1.848,
+        1.451
+      ],
+      "car_mesh": "modelnet40-car_0132/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0132/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        760,
+        263,
+        784,
+        248,
+        1039,
+        667,
+        1034,
+        715
+      ]
+    },
+    {
+      "id": "car_0133",
+      "bundle": "modelnet40-car_0133",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0133.off",
+      "source_faces": 62618,
+      "faces": 4627,
+      "vertices": 1925,
+      "size_m": [
+        4.3,
+        1.62,
+        1.324
+      ],
+      "car_mesh": "modelnet40-car_0133/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0133/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        563,
+        538,
+        472,
+        613,
+        848,
+        578,
+        782,
+        469
+      ]
+    },
+    {
+      "id": "car_0134",
+      "bundle": "modelnet40-car_0134",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0134.off",
+      "source_faces": 60599,
+      "faces": 4999,
+      "vertices": 2008,
+      "size_m": [
+        4.3,
+        1.589,
+        1.057
+      ],
+      "car_mesh": "modelnet40-car_0134/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0134/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        773,
+        498,
+        833,
+        547,
+        742,
+        443,
+        867,
+        534
+      ]
+    },
+    {
+      "id": "car_0135",
+      "bundle": "modelnet40-car_0135",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0135.off",
+      "source_faces": 62136,
+      "faces": 5000,
+      "vertices": 2332,
+      "size_m": [
+        4.3,
+        1.583,
+        1.208
+      ],
+      "car_mesh": "modelnet40-car_0135/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0135/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        774,
+        426,
+        798,
+        419,
+        848,
+        443,
+        890,
+        481
+      ]
+    },
+    {
+      "id": "car_0136",
+      "bundle": "modelnet40-car_0136",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0136.off",
+      "source_faces": 24994,
+      "faces": 4994,
+      "vertices": 2337,
+      "size_m": [
+        4.3,
+        1.548,
+        1.018
+      ],
+      "car_mesh": "modelnet40-car_0136/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0136/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        786,
+        307,
+        831,
+        321,
+        816,
+        695,
+        752,
+        670
+      ]
+    },
+    {
+      "id": "car_0137",
+      "bundle": "modelnet40-car_0137",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0137.off",
+      "source_faces": 114264,
+      "faces": 5000,
+      "vertices": 2120,
+      "size_m": [
+        4.3,
+        1.8,
+        1.266
+      ],
+      "car_mesh": "modelnet40-car_0137/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0137/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        702,
+        419,
+        886,
+        445,
+        834,
+        500,
+        931,
+        574
+      ]
+    },
+    {
+      "id": "car_0138",
+      "bundle": "modelnet40-car_0138",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0138.off",
+      "source_faces": 94901,
+      "faces": 4998,
+      "vertices": 2074,
+      "size_m": [
+        4.3,
+        1.867,
+        1.073
+      ],
+      "car_mesh": "modelnet40-car_0138/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0138/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        732,
+        694,
+        835,
+        770,
+        787,
+        399,
+        775,
+        516
+      ]
+    },
+    {
+      "id": "car_0139",
+      "bundle": "modelnet40-car_0139",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0139.off",
+      "source_faces": 197623,
+      "faces": 4968,
+      "vertices": 2281,
+      "size_m": [
+        4.3,
+        2.126,
+        1.57
+      ],
+      "car_mesh": "modelnet40-car_0139/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0139/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        846,
+        372,
+        992,
+        366,
+        945,
+        282,
+        973,
+        286
+      ]
+    },
+    {
+      "id": "car_0140",
+      "bundle": "modelnet40-car_0140",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0140.off",
+      "source_faces": 94114,
+      "faces": 4999,
+      "vertices": 2009,
+      "size_m": [
+        4.3,
+        1.86,
+        0.983
+      ],
+      "car_mesh": "modelnet40-car_0140/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0140/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        704,
+        749,
+        829,
+        822,
+        769,
+        469,
+        736,
+        538
+      ]
+    },
+    {
+      "id": "car_0141",
+      "bundle": "modelnet40-car_0141",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0141.off",
+      "source_faces": 23892,
+      "faces": 4997,
+      "vertices": 2272,
+      "size_m": [
+        4.3,
+        1.905,
+        1.281
+      ],
+      "car_mesh": "modelnet40-car_0141/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0141/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        743,
+        649,
+        795,
+        715,
+        681,
+        453,
+        670,
+        567
+      ]
+    },
+    {
+      "id": "car_0142",
+      "bundle": "modelnet40-car_0142",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0142.off",
+      "source_faces": 60986,
+      "faces": 4980,
+      "vertices": 1865,
+      "size_m": [
+        4.3,
+        1.995,
+        1.199
+      ],
+      "car_mesh": "modelnet40-car_0142/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0142/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        863,
+        505,
+        867,
+        491,
+        795,
+        519,
+        787,
+        442
+      ]
+    },
+    {
+      "id": "car_0143",
+      "bundle": "modelnet40-car_0143",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0143.off",
+      "source_faces": 74943,
+      "faces": 5000,
+      "vertices": 2047,
+      "size_m": [
+        4.3,
+        1.897,
+        1.923
+      ],
+      "car_mesh": "modelnet40-car_0143/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0143/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        898,
+        546,
+        897,
+        511,
+        728,
+        328,
+        940,
+        465
+      ]
+    },
+    {
+      "id": "car_0145",
+      "bundle": "modelnet40-car_0145",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0145.off",
+      "source_faces": 159637,
+      "faces": 4987,
+      "vertices": 2231,
+      "size_m": [
+        4.3,
+        1.83,
+        1.291
+      ],
+      "car_mesh": "modelnet40-car_0145/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0145/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        723,
+        646,
+        694,
+        627,
+        699,
+        515,
+        664,
+        522
+      ]
+    },
+    {
+      "id": "car_0146",
+      "bundle": "modelnet40-car_0146",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0146.off",
+      "source_faces": 15016,
+      "faces": 4997,
+      "vertices": 2533,
+      "size_m": [
+        4.3,
+        1.929,
+        1.328
+      ],
+      "car_mesh": "modelnet40-car_0146/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0146/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        787,
+        534,
+        812,
+        524,
+        894,
+        316,
+        921,
+        336
+      ]
+    },
+    {
+      "id": "car_0147",
+      "bundle": "modelnet40-car_0147",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0147.off",
+      "source_faces": 135011,
+      "faces": 4998,
+      "vertices": 2226,
+      "size_m": [
+        4.3,
+        1.783,
+        1.246
+      ],
+      "car_mesh": "modelnet40-car_0147/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0147/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        668,
+        482,
+        793,
+        526,
+        886,
+        436,
+        915,
+        449
+      ]
+    },
+    {
+      "id": "car_0148",
+      "bundle": "modelnet40-car_0148",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0148.off",
+      "source_faces": 63291,
+      "faces": 4998,
+      "vertices": 2011,
+      "size_m": [
+        4.3,
+        1.895,
+        1.379
+      ],
+      "car_mesh": "modelnet40-car_0148/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0148/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        862,
+        355,
+        930,
+        330,
+        1006,
+        338,
+        1121,
+        348
+      ]
+    },
+    {
+      "id": "car_0149",
+      "bundle": "modelnet40-car_0149",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0149.off",
+      "source_faces": 48912,
+      "faces": 4995,
+      "vertices": 2143,
+      "size_m": [
+        4.3,
+        1.842,
+        1.339
+      ],
+      "car_mesh": "modelnet40-car_0149/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0149/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        850,
+        371,
+        966,
+        355,
+        861,
+        348,
+        985,
+        442
+      ]
+    },
+    {
+      "id": "car_0150",
+      "bundle": "modelnet40-car_0150",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0150.off",
+      "source_faces": 5514,
+      "faces": 4993,
+      "vertices": 2390,
+      "size_m": [
+        4.3,
+        1.823,
+        1.457
+      ],
+      "car_mesh": "modelnet40-car_0150/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0150/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        607,
+        898,
+        610,
+        890,
+        472,
+        492,
+        476,
+        648
+      ]
+    },
+    {
+      "id": "car_0151",
+      "bundle": "modelnet40-car_0151",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0151.off",
+      "source_faces": 1773,
+      "faces": 1773,
+      "vertices": 1307,
+      "size_m": [
+        4.3,
+        2.062,
+        0.959
+      ],
+      "car_mesh": "modelnet40-car_0151/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0151/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        288,
+        103,
+        661,
+        106,
+        274,
+        67,
+        270,
+        61
+      ]
+    },
+    {
+      "id": "car_0152",
+      "bundle": "modelnet40-car_0152",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0152.off",
+      "source_faces": 31840,
+      "faces": 5000,
+      "vertices": 2418,
+      "size_m": [
+        4.3,
+        1.792,
+        1.398
+      ],
+      "car_mesh": "modelnet40-car_0152/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0152/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        556,
+        763,
+        603,
+        774,
+        687,
+        524,
+        639,
+        613
+      ]
+    },
+    {
+      "id": "car_0153",
+      "bundle": "modelnet40-car_0153",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0153.off",
+      "source_faces": 38534,
+      "faces": 4997,
+      "vertices": 2386,
+      "size_m": [
+        4.3,
+        1.407,
+        1.148
+      ],
+      "car_mesh": "modelnet40-car_0153/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0153/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        807,
+        551,
+        862,
+        567,
+        768,
+        518,
+        707,
+        512
+      ]
+    },
+    {
+      "id": "car_0154",
+      "bundle": "modelnet40-car_0154",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0154.off",
+      "source_faces": 19240,
+      "faces": 4998,
+      "vertices": 2271,
+      "size_m": [
+        4.3,
+        2.131,
+        1.624
+      ],
+      "car_mesh": "modelnet40-car_0154/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0154/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        808,
+        661,
+        852,
+        628,
+        813,
+        393,
+        818,
+        422
+      ]
+    },
+    {
+      "id": "car_0155",
+      "bundle": "modelnet40-car_0155",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0155.off",
+      "source_faces": 113708,
+      "faces": 5000,
+      "vertices": 2379,
+      "size_m": [
+        4.3,
+        1.597,
+        1.652
+      ],
+      "car_mesh": "modelnet40-car_0155/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0155/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        957,
+        480,
+        841,
+        446,
+        780,
+        481,
+        749,
+        478
+      ]
+    },
+    {
+      "id": "car_0156",
+      "bundle": "modelnet40-car_0156",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0156.off",
+      "source_faces": 4293,
+      "faces": 4293,
+      "vertices": 2398,
+      "size_m": [
+        4.3,
+        1.684,
+        1.28
+      ],
+      "car_mesh": "modelnet40-car_0156/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0156/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        520,
+        525,
+        519,
+        525,
+        693,
+        370,
+        712,
+        502
+      ]
+    },
+    {
+      "id": "car_0157",
+      "bundle": "modelnet40-car_0157",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0157.off",
+      "source_faces": 52708,
+      "faces": 4994,
+      "vertices": 2145,
+      "size_m": [
+        4.3,
+        1.703,
+        1.28
+      ],
+      "car_mesh": "modelnet40-car_0157/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0157/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        1052,
+        215,
+        1025,
+        216,
+        1118,
+        151,
+        1080,
+        164
+      ]
+    },
+    {
+      "id": "car_0158",
+      "bundle": "modelnet40-car_0158",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0158.off",
+      "source_faces": 54710,
+      "faces": 4910,
+      "vertices": 2447,
+      "size_m": [
+        4.3,
+        1.828,
+        1.203
+      ],
+      "car_mesh": "modelnet40-car_0158/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0158/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        759,
+        406,
+        753,
+        405,
+        845,
+        554,
+        852,
+        580
+      ]
+    },
+    {
+      "id": "car_0159",
+      "bundle": "modelnet40-car_0159",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0159.off",
+      "source_faces": 8795,
+      "faces": 4952,
+      "vertices": 2408,
+      "size_m": [
+        4.3,
+        1.429,
+        1.102
+      ],
+      "car_mesh": "modelnet40-car_0159/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0159/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        441,
+        588,
+        438,
+        598,
+        756,
+        801,
+        750,
+        804
+      ]
+    },
+    {
+      "id": "car_0160",
+      "bundle": "modelnet40-car_0160",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0160.off",
+      "source_faces": 57868,
+      "faces": 4997,
+      "vertices": 2462,
+      "size_m": [
+        4.3,
+        1.884,
+        1.494
+      ],
+      "car_mesh": "modelnet40-car_0160/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0160/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        561,
+        542,
+        676,
+        566,
+        760,
+        613,
+        796,
+        721
+      ]
+    },
+    {
+      "id": "car_0161",
+      "bundle": "modelnet40-car_0161",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0161.off",
+      "source_faces": 44369,
+      "faces": 4994,
+      "vertices": 2198,
+      "size_m": [
+        4.3,
+        1.896,
+        1.344
+      ],
+      "car_mesh": "modelnet40-car_0161/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0161/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        984,
+        266,
+        959,
+        300,
+        1036,
+        306,
+        985,
+        300
+      ]
+    },
+    {
+      "id": "car_0162",
+      "bundle": "modelnet40-car_0162",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0162.off",
+      "source_faces": 37441,
+      "faces": 4992,
+      "vertices": 2082,
+      "size_m": [
+        4.3,
+        1.79,
+        1.244
+      ],
+      "car_mesh": "modelnet40-car_0162/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0162/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        1033,
+        621,
+        1015,
+        717,
+        631,
+        253,
+        634,
+        312
+      ]
+    },
+    {
+      "id": "car_0163",
+      "bundle": "modelnet40-car_0163",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0163.off",
+      "source_faces": 75690,
+      "faces": 4993,
+      "vertices": 2169,
+      "size_m": [
+        4.3,
+        2.062,
+        1.244
+      ],
+      "car_mesh": "modelnet40-car_0163/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0163/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        497,
+        882,
+        622,
+        926,
+        543,
+        566,
+        573,
+        608
+      ]
+    },
+    {
+      "id": "car_0164",
+      "bundle": "modelnet40-car_0164",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0164.off",
+      "source_faces": 12523,
+      "faces": 4998,
+      "vertices": 2725,
+      "size_m": [
+        4.3,
+        1.635,
+        1.211
+      ],
+      "car_mesh": "modelnet40-car_0164/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0164/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        918,
+        433,
+        868,
+        363,
+        777,
+        496,
+        831,
+        500
+      ]
+    },
+    {
+      "id": "car_0166",
+      "bundle": "modelnet40-car_0166",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0166.off",
+      "source_faces": 32133,
+      "faces": 4949,
+      "vertices": 2366,
+      "size_m": [
+        4.3,
+        1.931,
+        1.286
+      ],
+      "car_mesh": "modelnet40-car_0166/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0166/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        700,
+        604,
+        707,
+        625,
+        775,
+        427,
+        809,
+        638
+      ]
+    },
+    {
+      "id": "car_0168",
+      "bundle": "modelnet40-car_0168",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0168.off",
+      "source_faces": 10330,
+      "faces": 4995,
+      "vertices": 2210,
+      "size_m": [
+        4.3,
+        1.808,
+        1.018
+      ],
+      "car_mesh": "modelnet40-car_0168/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0168/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        615,
+        506,
+        723,
+        523,
+        906,
+        565,
+        931,
+        612
+      ]
+    },
+    {
+      "id": "car_0169",
+      "bundle": "modelnet40-car_0169",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0169.off",
+      "source_faces": 24743,
+      "faces": 4999,
+      "vertices": 2302,
+      "size_m": [
+        4.3,
+        2.088,
+        1.669
+      ],
+      "car_mesh": "modelnet40-car_0169/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0169/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        602,
+        763,
+        653,
+        767,
+        681,
+        562,
+        693,
+        459
+      ]
+    },
+    {
+      "id": "car_0170",
+      "bundle": "modelnet40-car_0170",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0170.off",
+      "source_faces": 28659,
+      "faces": 4999,
+      "vertices": 2232,
+      "size_m": [
+        4.3,
+        1.909,
+        1.453
+      ],
+      "car_mesh": "modelnet40-car_0170/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0170/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        911,
+        390,
+        1012,
+        380,
+        937,
+        251,
+        923,
+        225
+      ]
+    },
+    {
+      "id": "car_0172",
+      "bundle": "modelnet40-car_0172",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0172.off",
+      "source_faces": 40072,
+      "faces": 4997,
+      "vertices": 2287,
+      "size_m": [
+        4.3,
+        1.732,
+        1.214
+      ],
+      "car_mesh": "modelnet40-car_0172/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0172/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        712,
+        454,
+        789,
+        472,
+        924,
+        466,
+        929,
+        552
+      ]
+    },
+    {
+      "id": "car_0173",
+      "bundle": "modelnet40-car_0173",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0173.off",
+      "source_faces": 27318,
+      "faces": 4926,
+      "vertices": 2261,
+      "size_m": [
+        4.3,
+        1.94,
+        1.306
+      ],
+      "car_mesh": "modelnet40-car_0173/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0173/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        664,
+        789,
+        531,
+        732,
+        707,
+        478,
+        595,
+        593
+      ]
+    },
+    {
+      "id": "car_0174",
+      "bundle": "modelnet40-car_0174",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0174.off",
+      "source_faces": 85115,
+      "faces": 4999,
+      "vertices": 2077,
+      "size_m": [
+        4.3,
+        2.051,
+        1.459
+      ],
+      "car_mesh": "modelnet40-car_0174/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0174/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        793,
+        472,
+        714,
+        470,
+        1001,
+        294,
+        1057,
+        316
+      ]
+    },
+    {
+      "id": "car_0175",
+      "bundle": "modelnet40-car_0175",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0175.off",
+      "source_faces": 13170,
+      "faces": 4998,
+      "vertices": 2451,
+      "size_m": [
+        4.3,
+        1.795,
+        1.613
+      ],
+      "car_mesh": "modelnet40-car_0175/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0175/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        651,
+        578,
+        747,
+        598,
+        727,
+        421,
+        762,
+        606
+      ]
+    },
+    {
+      "id": "car_0176",
+      "bundle": "modelnet40-car_0176",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0176.off",
+      "source_faces": 26622,
+      "faces": 4999,
+      "vertices": 2504,
+      "size_m": [
+        4.3,
+        1.986,
+        1.51
+      ],
+      "car_mesh": "modelnet40-car_0176/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0176/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        688,
+        748,
+        610,
+        682,
+        721,
+        494,
+        740,
+        674
+      ]
+    },
+    {
+      "id": "car_0177",
+      "bundle": "modelnet40-car_0177",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0177.off",
+      "source_faces": 44180,
+      "faces": 4971,
+      "vertices": 2312,
+      "size_m": [
+        4.3,
+        1.878,
+        1.242
+      ],
+      "car_mesh": "modelnet40-car_0177/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0177/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        671,
+        772,
+        655,
+        811,
+        569,
+        509,
+        559,
+        596
+      ]
+    },
+    {
+      "id": "car_0178",
+      "bundle": "modelnet40-car_0178",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0178.off",
+      "source_faces": 53436,
+      "faces": 4927,
+      "vertices": 2285,
+      "size_m": [
+        4.3,
+        2.058,
+        1.43
+      ],
+      "car_mesh": "modelnet40-car_0178/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0178/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        790,
+        534,
+        801,
+        535,
+        811,
+        447,
+        766,
+        501
+      ]
+    },
+    {
+      "id": "car_0179",
+      "bundle": "modelnet40-car_0179",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0179.off",
+      "source_faces": 63763,
+      "faces": 4997,
+      "vertices": 1995,
+      "size_m": [
+        4.3,
+        1.98,
+        1.534
+      ],
+      "car_mesh": "modelnet40-car_0179/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0179/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        823,
+        459,
+        842,
+        500,
+        941,
+        468,
+        825,
+        564
+      ]
+    },
+    {
+      "id": "car_0181",
+      "bundle": "modelnet40-car_0181",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0181.off",
+      "source_faces": 29936,
+      "faces": 4993,
+      "vertices": 2306,
+      "size_m": [
+        4.3,
+        1.534,
+        1.256
+      ],
+      "car_mesh": "modelnet40-car_0181/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0181/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        627,
+        620,
+        637,
+        583,
+        959,
+        379,
+        953,
+        415
+      ]
+    },
+    {
+      "id": "car_0182",
+      "bundle": "modelnet40-car_0182",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0182.off",
+      "source_faces": 227543,
+      "faces": 4993,
+      "vertices": 2047,
+      "size_m": [
+        4.3,
+        1.754,
+        1.228
+      ],
+      "car_mesh": "modelnet40-car_0182/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0182/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        827,
+        484,
+        881,
+        533,
+        811,
+        393,
+        940,
+        472
+      ]
+    },
+    {
+      "id": "car_0183",
+      "bundle": "modelnet40-car_0183",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0183.off",
+      "source_faces": 68524,
+      "faces": 4996,
+      "vertices": 2215,
+      "size_m": [
+        4.3,
+        1.753,
+        1.283
+      ],
+      "car_mesh": "modelnet40-car_0183/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0183/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        828,
+        515,
+        744,
+        508,
+        882,
+        419,
+        762,
+        404
+      ]
+    },
+    {
+      "id": "car_0184",
+      "bundle": "modelnet40-car_0184",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0184.off",
+      "source_faces": 96079,
+      "faces": 5000,
+      "vertices": 2175,
+      "size_m": [
+        4.3,
+        1.643,
+        1.178
+      ],
+      "car_mesh": "modelnet40-car_0184/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0184/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        599,
+        692,
+        630,
+        807,
+        780,
+        446,
+        716,
+        532
+      ]
+    },
+    {
+      "id": "car_0185",
+      "bundle": "modelnet40-car_0185",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0185.off",
+      "source_faces": 50388,
+      "faces": 4990,
+      "vertices": 2376,
+      "size_m": [
+        4.3,
+        1.741,
+        1.11
+      ],
+      "car_mesh": "modelnet40-car_0185/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0185/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        716,
+        487,
+        820,
+        504,
+        818,
+        416,
+        938,
+        426
+      ]
+    },
+    {
+      "id": "car_0186",
+      "bundle": "modelnet40-car_0186",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0186.off",
+      "source_faces": 63460,
+      "faces": 4999,
+      "vertices": 2149,
+      "size_m": [
+        4.3,
+        2.106,
+        1.587
+      ],
+      "car_mesh": "modelnet40-car_0186/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0186/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        689,
+        605,
+        763,
+        563,
+        903,
+        391,
+        917,
+        467
+      ]
+    },
+    {
+      "id": "car_0187",
+      "bundle": "modelnet40-car_0187",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0187.off",
+      "source_faces": 27643,
+      "faces": 4957,
+      "vertices": 2369,
+      "size_m": [
+        4.3,
+        1.845,
+        1.299
+      ],
+      "car_mesh": "modelnet40-car_0187/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0187/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        811,
+        483,
+        726,
+        536,
+        912,
+        323,
+        974,
+        404
+      ]
+    },
+    {
+      "id": "car_0188",
+      "bundle": "modelnet40-car_0188",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0188.off",
+      "source_faces": 87586,
+      "faces": 4996,
+      "vertices": 1723,
+      "size_m": [
+        4.3,
+        1.793,
+        1.252
+      ],
+      "car_mesh": "modelnet40-car_0188/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0188/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        812,
+        573,
+        753,
+        611,
+        804,
+        564,
+        766,
+        560
+      ]
+    },
+    {
+      "id": "car_0190",
+      "bundle": "modelnet40-car_0190",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0190.off",
+      "source_faces": 100121,
+      "faces": 4999,
+      "vertices": 2116,
+      "size_m": [
+        4.3,
+        1.774,
+        1.319
+      ],
+      "car_mesh": "modelnet40-car_0190/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0190/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        824,
+        495,
+        903,
+        499,
+        793,
+        395,
+        852,
+        480
+      ]
+    },
+    {
+      "id": "car_0191",
+      "bundle": "modelnet40-car_0191",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0191.off",
+      "source_faces": 44644,
+      "faces": 4999,
+      "vertices": 2143,
+      "size_m": [
+        4.3,
+        1.914,
+        1.081
+      ],
+      "car_mesh": "modelnet40-car_0191/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0191/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        542,
+        635,
+        698,
+        609,
+        762,
+        595,
+        750,
+        559
+      ]
+    },
+    {
+      "id": "car_0192",
+      "bundle": "modelnet40-car_0192",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0192.off",
+      "source_faces": 34144,
+      "faces": 5000,
+      "vertices": 2093,
+      "size_m": [
+        4.3,
+        1.994,
+        1.774
+      ],
+      "car_mesh": "modelnet40-car_0192/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0192/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        925,
+        429,
+        866,
+        360,
+        868,
+        421,
+        946,
+        486
+      ]
+    },
+    {
+      "id": "car_0193",
+      "bundle": "modelnet40-car_0193",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0193.off",
+      "source_faces": 11652,
+      "faces": 4996,
+      "vertices": 2528,
+      "size_m": [
+        4.3,
+        1.692,
+        1.341
+      ],
+      "car_mesh": "modelnet40-car_0193/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0193/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        717,
+        429,
+        775,
+        426,
+        965,
+        327,
+        1050,
+        361
+      ]
+    },
+    {
+      "id": "car_0194",
+      "bundle": "modelnet40-car_0194",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0194.off",
+      "source_faces": 105013,
+      "faces": 4999,
+      "vertices": 2021,
+      "size_m": [
+        4.3,
+        2.032,
+        1.242
+      ],
+      "car_mesh": "modelnet40-car_0194/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0194/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        754,
+        514,
+        835,
+        508,
+        922,
+        436,
+        938,
+        395
+      ]
+    },
+    {
+      "id": "car_0195",
+      "bundle": "modelnet40-car_0195",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0195.off",
+      "source_faces": 40459,
+      "faces": 4991,
+      "vertices": 2225,
+      "size_m": [
+        4.3,
+        2.031,
+        1.275
+      ],
+      "car_mesh": "modelnet40-car_0195/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0195/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        832,
+        426,
+        707,
+        420,
+        1122,
+        284,
+        1097,
+        283
+      ]
+    },
+    {
+      "id": "car_0196",
+      "bundle": "modelnet40-car_0196",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0196.off",
+      "source_faces": 12765,
+      "faces": 4997,
+      "vertices": 2161,
+      "size_m": [
+        4.3,
+        2.021,
+        1.666
+      ],
+      "car_mesh": "modelnet40-car_0196/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0196/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        681,
+        762,
+        677,
+        796,
+        598,
+        510,
+        598,
+        570
+      ]
+    },
+    {
+      "id": "car_0197",
+      "bundle": "modelnet40-car_0197",
+      "split": "train",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/train/car_0197.off",
+      "source_faces": 68378,
+      "faces": 4991,
+      "vertices": 2074,
+      "size_m": [
+        4.3,
+        2.006,
+        1.411
+      ],
+      "car_mesh": "modelnet40-car_0197/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0197/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        826,
+        538,
+        822,
+        539,
+        935,
+        379,
+        892,
+        425
+      ]
+    },
+    {
+      "id": "car_0198",
+      "bundle": "modelnet40-car_0198",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0198.off",
+      "source_faces": 11627,
+      "faces": 4996,
+      "vertices": 2496,
+      "size_m": [
+        4.3,
+        1.961,
+        1.502
+      ],
+      "car_mesh": "modelnet40-car_0198/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0198/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        860,
+        383,
+        866,
+        384,
+        703,
+        478,
+        703,
+        766
+      ]
+    },
+    {
+      "id": "car_0199",
+      "bundle": "modelnet40-car_0199",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0199.off",
+      "source_faces": 53092,
+      "faces": 5000,
+      "vertices": 2201,
+      "size_m": [
+        4.3,
+        1.762,
+        1.138
+      ],
+      "car_mesh": "modelnet40-car_0199/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0199/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        653,
+        628,
+        658,
+        648,
+        609,
+        688,
+        612,
+        701
+      ]
+    },
+    {
+      "id": "car_0200",
+      "bundle": "modelnet40-car_0200",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0200.off",
+      "source_faces": 80087,
+      "faces": 4920,
+      "vertices": 2237,
+      "size_m": [
+        4.3,
+        1.872,
+        1.265
+      ],
+      "car_mesh": "modelnet40-car_0200/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0200/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        745,
+        595,
+        601,
+        548,
+        812,
+        557,
+        696,
+        567
+      ]
+    },
+    {
+      "id": "car_0201",
+      "bundle": "modelnet40-car_0201",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0201.off",
+      "source_faces": 150310,
+      "faces": 5000,
+      "vertices": 1789,
+      "size_m": [
+        4.3,
+        2.105,
+        1.211
+      ],
+      "car_mesh": "modelnet40-car_0201/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0201/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        864,
+        709,
+        757,
+        634,
+        864,
+        432,
+        704,
+        374
+      ]
+    },
+    {
+      "id": "car_0202",
+      "bundle": "modelnet40-car_0202",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0202.off",
+      "source_faces": 148384,
+      "faces": 4994,
+      "vertices": 2519,
+      "size_m": [
+        4.3,
+        1.984,
+        1.427
+      ],
+      "car_mesh": "modelnet40-car_0202/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0202/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        714,
+        601,
+        646,
+        600,
+        674,
+        603,
+        650,
+        605
+      ]
+    },
+    {
+      "id": "car_0203",
+      "bundle": "modelnet40-car_0203",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0203.off",
+      "source_faces": 88303,
+      "faces": 4994,
+      "vertices": 2261,
+      "size_m": [
+        4.3,
+        1.909,
+        1.435
+      ],
+      "car_mesh": "modelnet40-car_0203/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0203/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        608,
+        754,
+        537,
+        787,
+        751,
+        582,
+        620,
+        464
+      ]
+    },
+    {
+      "id": "car_0204",
+      "bundle": "modelnet40-car_0204",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0204.off",
+      "source_faces": 29858,
+      "faces": 5000,
+      "vertices": 2219,
+      "size_m": [
+        4.3,
+        1.859,
+        1.258
+      ],
+      "car_mesh": "modelnet40-car_0204/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0204/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        882,
+        617,
+        913,
+        659,
+        622,
+        384,
+        663,
+        436
+      ]
+    },
+    {
+      "id": "car_0205",
+      "bundle": "modelnet40-car_0205",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0205.off",
+      "source_faces": 78492,
+      "faces": 4998,
+      "vertices": 2135,
+      "size_m": [
+        4.3,
+        1.953,
+        1.327
+      ],
+      "car_mesh": "modelnet40-car_0205/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0205/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        946,
+        277,
+        890,
+        277,
+        1074,
+        290,
+        1083,
+        288
+      ]
+    },
+    {
+      "id": "car_0206",
+      "bundle": "modelnet40-car_0206",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0206.off",
+      "source_faces": 36340,
+      "faces": 4992,
+      "vertices": 2442,
+      "size_m": [
+        4.3,
+        1.569,
+        1.127
+      ],
+      "car_mesh": "modelnet40-car_0206/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0206/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        806,
+        377,
+        694,
+        368,
+        1020,
+        440,
+        900,
+        567
+      ]
+    },
+    {
+      "id": "car_0207",
+      "bundle": "modelnet40-car_0207",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0207.off",
+      "source_faces": 1844,
+      "faces": 1844,
+      "vertices": 1192,
+      "size_m": [
+        4.3,
+        1.768,
+        1.343
+      ],
+      "car_mesh": "modelnet40-car_0207/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0207/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        236,
+        243,
+        235,
+        247,
+        272,
+        224,
+        274,
+        221
+      ]
+    },
+    {
+      "id": "car_0208",
+      "bundle": "modelnet40-car_0208",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0208.off",
+      "source_faces": 91114,
+      "faces": 4999,
+      "vertices": 2042,
+      "size_m": [
+        4.3,
+        1.795,
+        1.25
+      ],
+      "car_mesh": "modelnet40-car_0208/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0208/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        697,
+        516,
+        717,
+        484,
+        979,
+        427,
+        939,
+        410
+      ]
+    },
+    {
+      "id": "car_0209",
+      "bundle": "modelnet40-car_0209",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0209.off",
+      "source_faces": 37765,
+      "faces": 5000,
+      "vertices": 2431,
+      "size_m": [
+        4.3,
+        1.619,
+        1.041
+      ],
+      "car_mesh": "modelnet40-car_0209/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0209/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        978,
+        421,
+        964,
+        515,
+        583,
+        535,
+        608,
+        595
+      ]
+    },
+    {
+      "id": "car_0210",
+      "bundle": "modelnet40-car_0210",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0210.off",
+      "source_faces": 5739,
+      "faces": 4998,
+      "vertices": 2522,
+      "size_m": [
+        4.3,
+        1.635,
+        1.349
+      ],
+      "car_mesh": "modelnet40-car_0210/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0210/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        798,
+        357,
+        812,
+        370,
+        952,
+        424,
+        922,
+        496
+      ]
+    },
+    {
+      "id": "car_0211",
+      "bundle": "modelnet40-car_0211",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0211.off",
+      "source_faces": 37793,
+      "faces": 4992,
+      "vertices": 2371,
+      "size_m": [
+        4.3,
+        1.889,
+        1.231
+      ],
+      "car_mesh": "modelnet40-car_0211/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0211/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        637,
+        685,
+        670,
+        676,
+        658,
+        599,
+        652,
+        481
+      ]
+    },
+    {
+      "id": "car_0212",
+      "bundle": "modelnet40-car_0212",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0212.off",
+      "source_faces": 81392,
+      "faces": 4973,
+      "vertices": 1796,
+      "size_m": [
+        4.3,
+        1.716,
+        1.542
+      ],
+      "car_mesh": "modelnet40-car_0212/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0212/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        826,
+        535,
+        844,
+        524,
+        837,
+        503,
+        914,
+        534
+      ]
+    },
+    {
+      "id": "car_0213",
+      "bundle": "modelnet40-car_0213",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0213.off",
+      "source_faces": 36518,
+      "faces": 4970,
+      "vertices": 2239,
+      "size_m": [
+        4.3,
+        2.241,
+        1.476
+      ],
+      "car_mesh": "modelnet40-car_0213/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0213/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        831,
+        578,
+        889,
+        589,
+        646,
+        484,
+        750,
+        519
+      ]
+    },
+    {
+      "id": "car_0214",
+      "bundle": "modelnet40-car_0214",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0214.off",
+      "source_faces": 50813,
+      "faces": 4999,
+      "vertices": 2081,
+      "size_m": [
+        4.3,
+        1.945,
+        0.976
+      ],
+      "car_mesh": "modelnet40-car_0214/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0214/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        940,
+        550,
+        748,
+        544,
+        903,
+        333,
+        988,
+        435
+      ]
+    },
+    {
+      "id": "car_0215",
+      "bundle": "modelnet40-car_0215",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0215.off",
+      "source_faces": 219710,
+      "faces": 4978,
+      "vertices": 2059,
+      "size_m": [
+        4.3,
+        1.941,
+        1.164
+      ],
+      "car_mesh": "modelnet40-car_0215/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0215/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        989,
+        341,
+        1026,
+        356,
+        961,
+        243,
+        1076,
+        249
+      ]
+    },
+    {
+      "id": "car_0216",
+      "bundle": "modelnet40-car_0216",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0216.off",
+      "source_faces": 25908,
+      "faces": 5000,
+      "vertices": 2350,
+      "size_m": [
+        4.3,
+        1.753,
+        1.355
+      ],
+      "car_mesh": "modelnet40-car_0216/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0216/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        683,
+        472,
+        696,
+        499,
+        974,
+        518,
+        903,
+        507
+      ]
+    },
+    {
+      "id": "car_0217",
+      "bundle": "modelnet40-car_0217",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0217.off",
+      "source_faces": 20560,
+      "faces": 4995,
+      "vertices": 2162,
+      "size_m": [
+        4.3,
+        2.142,
+        1.162
+      ],
+      "car_mesh": "modelnet40-car_0217/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0217/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        658,
+        748,
+        740,
+        715,
+        723,
+        503,
+        598,
+        541
+      ]
+    },
+    {
+      "id": "car_0218",
+      "bundle": "modelnet40-car_0218",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0218.off",
+      "source_faces": 69133,
+      "faces": 4973,
+      "vertices": 2182,
+      "size_m": [
+        4.3,
+        1.796,
+        1.436
+      ],
+      "car_mesh": "modelnet40-car_0218/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0218/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        762,
+        580,
+        660,
+        647,
+        795,
+        465,
+        691,
+        478
+      ]
+    },
+    {
+      "id": "car_0219",
+      "bundle": "modelnet40-car_0219",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0219.off",
+      "source_faces": 37855,
+      "faces": 4996,
+      "vertices": 2415,
+      "size_m": [
+        4.3,
+        1.591,
+        1.343
+      ],
+      "car_mesh": "modelnet40-car_0219/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0219/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        737,
+        552,
+        800,
+        587,
+        728,
+        422,
+        950,
+        497
+      ]
+    },
+    {
+      "id": "car_0220",
+      "bundle": "modelnet40-car_0220",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0220.off",
+      "source_faces": 21733,
+      "faces": 4943,
+      "vertices": 2348,
+      "size_m": [
+        4.3,
+        1.83,
+        1.286
+      ],
+      "car_mesh": "modelnet40-car_0220/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0220/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        836,
+        494,
+        768,
+        507,
+        902,
+        298,
+        859,
+        454
+      ]
+    },
+    {
+      "id": "car_0221",
+      "bundle": "modelnet40-car_0221",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0221.off",
+      "source_faces": 48844,
+      "faces": 4975,
+      "vertices": 2009,
+      "size_m": [
+        4.3,
+        1.973,
+        1.784
+      ],
+      "car_mesh": "modelnet40-car_0221/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0221/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        892,
+        446,
+        823,
+        465,
+        992,
+        265,
+        1008,
+        366
+      ]
+    },
+    {
+      "id": "car_0222",
+      "bundle": "modelnet40-car_0222",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0222.off",
+      "source_faces": 14811,
+      "faces": 4997,
+      "vertices": 2412,
+      "size_m": [
+        4.3,
+        1.773,
+        1.554
+      ],
+      "car_mesh": "modelnet40-car_0222/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0222/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        773,
+        663,
+        732,
+        653,
+        818,
+        326,
+        783,
+        503
+      ]
+    },
+    {
+      "id": "car_0223",
+      "bundle": "modelnet40-car_0223",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0223.off",
+      "source_faces": 104866,
+      "faces": 4997,
+      "vertices": 2161,
+      "size_m": [
+        4.3,
+        1.985,
+        1.536
+      ],
+      "car_mesh": "modelnet40-car_0223/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0223/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        961,
+        446,
+        971,
+        486,
+        861,
+        316,
+        853,
+        402
+      ]
+    },
+    {
+      "id": "car_0224",
+      "bundle": "modelnet40-car_0224",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0224.off",
+      "source_faces": 98270,
+      "faces": 4941,
+      "vertices": 2248,
+      "size_m": [
+        4.3,
+        1.975,
+        1.488
+      ],
+      "car_mesh": "modelnet40-car_0224/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0224/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        812,
+        511,
+        804,
+        499,
+        776,
+        463,
+        795,
+        494
+      ]
+    },
+    {
+      "id": "car_0225",
+      "bundle": "modelnet40-car_0225",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0225.off",
+      "source_faces": 10802,
+      "faces": 4997,
+      "vertices": 2550,
+      "size_m": [
+        4.3,
+        1.941,
+        1.35
+      ],
+      "car_mesh": "modelnet40-car_0225/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0225/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        1054,
+        303,
+        1006,
+        298,
+        1063,
+        169,
+        1064,
+        168
+      ]
+    },
+    {
+      "id": "car_0227",
+      "bundle": "modelnet40-car_0227",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0227.off",
+      "source_faces": 34244,
+      "faces": 4997,
+      "vertices": 2479,
+      "size_m": [
+        4.3,
+        2.069,
+        1.627
+      ],
+      "car_mesh": "modelnet40-car_0227/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0227/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        630,
+        557,
+        658,
+        592,
+        884,
+        571,
+        822,
+        472
+      ]
+    },
+    {
+      "id": "car_0228",
+      "bundle": "modelnet40-car_0228",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0228.off",
+      "source_faces": 27074,
+      "faces": 4992,
+      "vertices": 2477,
+      "size_m": [
+        4.3,
+        2.344,
+        1.874
+      ],
+      "car_mesh": "modelnet40-car_0228/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0228/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        748,
+        479,
+        756,
+        467,
+        1057,
+        282,
+        1054,
+        258
+      ]
+    },
+    {
+      "id": "car_0229",
+      "bundle": "modelnet40-car_0229",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0229.off",
+      "source_faces": 65779,
+      "faces": 4992,
+      "vertices": 2126,
+      "size_m": [
+        4.3,
+        1.848,
+        1.288
+      ],
+      "car_mesh": "modelnet40-car_0229/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0229/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        857,
+        483,
+        860,
+        484,
+        844,
+        423,
+        859,
+        420
+      ]
+    },
+    {
+      "id": "car_0230",
+      "bundle": "modelnet40-car_0230",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0230.off",
+      "source_faces": 52528,
+      "faces": 4967,
+      "vertices": 2184,
+      "size_m": [
+        4.3,
+        1.919,
+        1.578
+      ],
+      "car_mesh": "modelnet40-car_0230/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0230/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        817,
+        357,
+        923,
+        346,
+        1033,
+        232,
+        1114,
+        231
+      ]
+    },
+    {
+      "id": "car_0231",
+      "bundle": "modelnet40-car_0231",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0231.off",
+      "source_faces": 45794,
+      "faces": 4999,
+      "vertices": 2274,
+      "size_m": [
+        4.3,
+        1.9,
+        1.642
+      ],
+      "car_mesh": "modelnet40-car_0231/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0231/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        719,
+        588,
+        702,
+        544,
+        781,
+        518,
+        782,
+        468
+      ]
+    },
+    {
+      "id": "car_0233",
+      "bundle": "modelnet40-car_0233",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0233.off",
+      "source_faces": 80663,
+      "faces": 4996,
+      "vertices": 2265,
+      "size_m": [
+        4.3,
+        1.647,
+        1.181
+      ],
+      "car_mesh": "modelnet40-car_0233/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0233/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        755,
+        335,
+        706,
+        343,
+        1107,
+        508,
+        1086,
+        557
+      ]
+    },
+    {
+      "id": "car_0234",
+      "bundle": "modelnet40-car_0234",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0234.off",
+      "source_faces": 22079,
+      "faces": 4999,
+      "vertices": 2424,
+      "size_m": [
+        4.3,
+        1.557,
+        1.172
+      ],
+      "car_mesh": "modelnet40-car_0234/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0234/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        699,
+        551,
+        708,
+        536,
+        736,
+        611,
+        762,
+        705
+      ]
+    },
+    {
+      "id": "car_0235",
+      "bundle": "modelnet40-car_0235",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0235.off",
+      "source_faces": 15858,
+      "faces": 4999,
+      "vertices": 2090,
+      "size_m": [
+        4.3,
+        1.785,
+        1.418
+      ],
+      "car_mesh": "modelnet40-car_0235/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0235/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        669,
+        610,
+        752,
+        585,
+        916,
+        328,
+        886,
+        471
+      ]
+    },
+    {
+      "id": "car_0237",
+      "bundle": "modelnet40-car_0237",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0237.off",
+      "source_faces": 40341,
+      "faces": 4998,
+      "vertices": 2015,
+      "size_m": [
+        4.3,
+        1.848,
+        1.45
+      ],
+      "car_mesh": "modelnet40-car_0237/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0237/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        651,
+        411,
+        674,
+        407,
+        811,
+        760,
+        759,
+        813
+      ]
+    },
+    {
+      "id": "car_0238",
+      "bundle": "modelnet40-car_0238",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0238.off",
+      "source_faces": 104916,
+      "faces": 4993,
+      "vertices": 2024,
+      "size_m": [
+        4.3,
+        1.975,
+        1.434
+      ],
+      "car_mesh": "modelnet40-car_0238/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0238/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        728,
+        633,
+        742,
+        608,
+        707,
+        464,
+        743,
+        622
+      ]
+    },
+    {
+      "id": "car_0239",
+      "bundle": "modelnet40-car_0239",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0239.off",
+      "source_faces": 29604,
+      "faces": 5000,
+      "vertices": 2110,
+      "size_m": [
+        4.3,
+        1.858,
+        1.286
+      ],
+      "car_mesh": "modelnet40-car_0239/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0239/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        909,
+        528,
+        806,
+        501,
+        838,
+        421,
+        818,
+        478
+      ]
+    },
+    {
+      "id": "car_0240",
+      "bundle": "modelnet40-car_0240",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0240.off",
+      "source_faces": 60416,
+      "faces": 5000,
+      "vertices": 1948,
+      "size_m": [
+        4.3,
+        1.724,
+        1.181
+      ],
+      "car_mesh": "modelnet40-car_0240/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0240/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        685,
+        656,
+        699,
+        596,
+        923,
+        498,
+        934,
+        545
+      ]
+    },
+    {
+      "id": "car_0241",
+      "bundle": "modelnet40-car_0241",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0241.off",
+      "source_faces": 21611,
+      "faces": 4996,
+      "vertices": 2439,
+      "size_m": [
+        4.3,
+        1.589,
+        1.192
+      ],
+      "car_mesh": "modelnet40-car_0241/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0241/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        725,
+        637,
+        804,
+        636,
+        812,
+        291,
+        844,
+        408
+      ]
+    },
+    {
+      "id": "car_0242",
+      "bundle": "modelnet40-car_0242",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0242.off",
+      "source_faces": 72421,
+      "faces": 4999,
+      "vertices": 2360,
+      "size_m": [
+        4.3,
+        1.92,
+        1.377
+      ],
+      "car_mesh": "modelnet40-car_0242/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0242/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        614,
+        651,
+        627,
+        631,
+        682,
+        578,
+        767,
+        533
+      ]
+    },
+    {
+      "id": "car_0243",
+      "bundle": "modelnet40-car_0243",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0243.off",
+      "source_faces": 47957,
+      "faces": 4990,
+      "vertices": 2364,
+      "size_m": [
+        4.3,
+        2.058,
+        1.987
+      ],
+      "car_mesh": "modelnet40-car_0243/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0243/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        848,
+        546,
+        738,
+        570,
+        686,
+        452,
+        699,
+        580
+      ]
+    },
+    {
+      "id": "car_0245",
+      "bundle": "modelnet40-car_0245",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0245.off",
+      "source_faces": 19490,
+      "faces": 4973,
+      "vertices": 2468,
+      "size_m": [
+        4.3,
+        2.015,
+        1.717
+      ],
+      "car_mesh": "modelnet40-car_0245/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0245/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        713,
+        768,
+        608,
+        596,
+        752,
+        424,
+        764,
+        709
+      ]
+    },
+    {
+      "id": "car_0246",
+      "bundle": "modelnet40-car_0246",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0246.off",
+      "source_faces": 1722,
+      "faces": 1722,
+      "vertices": 2400,
+      "size_m": [
+        4.3,
+        1.5,
+        1.187
+      ],
+      "car_mesh": "modelnet40-car_0246/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0246/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        326,
+        113,
+        340,
+        111,
+        351,
+        71,
+        351,
+        69
+      ]
+    },
+    {
+      "id": "car_0247",
+      "bundle": "modelnet40-car_0247",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0247.off",
+      "source_faces": 24130,
+      "faces": 4996,
+      "vertices": 2317,
+      "size_m": [
+        4.3,
+        1.708,
+        1.114
+      ],
+      "car_mesh": "modelnet40-car_0247/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0247/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        829,
+        513,
+        745,
+        527,
+        703,
+        609,
+        700,
+        568
+      ]
+    },
+    {
+      "id": "car_0248",
+      "bundle": "modelnet40-car_0248",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0248.off",
+      "source_faces": 1047,
+      "faces": 1047,
+      "vertices": 1300,
+      "size_m": [
+        4.3,
+        1.602,
+        1.288
+      ],
+      "car_mesh": "modelnet40-car_0248/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0248/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        192,
+        90,
+        193,
+        87,
+        199,
+        45,
+        197,
+        47
+      ]
+    },
+    {
+      "id": "car_0249",
+      "bundle": "modelnet40-car_0249",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0249.off",
+      "source_faces": 152136,
+      "faces": 4993,
+      "vertices": 2337,
+      "size_m": [
+        4.3,
+        1.854,
+        1.133
+      ],
+      "car_mesh": "modelnet40-car_0249/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0249/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        709,
+        730,
+        768,
+        795,
+        677,
+        400,
+        714,
+        447
+      ]
+    },
+    {
+      "id": "car_0250",
+      "bundle": "modelnet40-car_0250",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0250.off",
+      "source_faces": 80227,
+      "faces": 4958,
+      "vertices": 2395,
+      "size_m": [
+        4.3,
+        1.832,
+        1.539
+      ],
+      "car_mesh": "modelnet40-car_0250/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0250/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        826,
+        339,
+        777,
+        278,
+        927,
+        492,
+        916,
+        537
+      ]
+    },
+    {
+      "id": "car_0251",
+      "bundle": "modelnet40-car_0251",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0251.off",
+      "source_faces": 27376,
+      "faces": 4998,
+      "vertices": 2146,
+      "size_m": [
+        4.3,
+        2.082,
+        1.615
+      ],
+      "car_mesh": "modelnet40-car_0251/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0251/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        790,
+        632,
+        774,
+        607,
+        784,
+        388,
+        790,
+        521
+      ]
+    },
+    {
+      "id": "car_0253",
+      "bundle": "modelnet40-car_0253",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0253.off",
+      "source_faces": 22937,
+      "faces": 4991,
+      "vertices": 2379,
+      "size_m": [
+        4.3,
+        2.05,
+        1.598
+      ],
+      "car_mesh": "modelnet40-car_0253/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0253/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        761,
+        618,
+        717,
+        647,
+        754,
+        414,
+        737,
+        589
+      ]
+    },
+    {
+      "id": "car_0254",
+      "bundle": "modelnet40-car_0254",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0254.off",
+      "source_faces": 8913,
+      "faces": 4979,
+      "vertices": 2679,
+      "size_m": [
+        4.3,
+        1.694,
+        1.413
+      ],
+      "car_mesh": "modelnet40-car_0254/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0254/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        644,
+        370,
+        617,
+        392,
+        847,
+        503,
+        936,
+        838
+      ]
+    },
+    {
+      "id": "car_0255",
+      "bundle": "modelnet40-car_0255",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0255.off",
+      "source_faces": 45257,
+      "faces": 4994,
+      "vertices": 2357,
+      "size_m": [
+        4.3,
+        1.883,
+        1.545
+      ],
+      "car_mesh": "modelnet40-car_0255/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0255/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        796,
+        387,
+        829,
+        366,
+        974,
+        375,
+        998,
+        400
+      ]
+    },
+    {
+      "id": "car_0256",
+      "bundle": "modelnet40-car_0256",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0256.off",
+      "source_faces": 215510,
+      "faces": 4813,
+      "vertices": 2149,
+      "size_m": [
+        4.3,
+        1.82,
+        1.29
+      ],
+      "car_mesh": "modelnet40-car_0256/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0256/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        906,
+        271,
+        814,
+        248,
+        1099,
+        269,
+        1002,
+        276
+      ]
+    },
+    {
+      "id": "car_0257",
+      "bundle": "modelnet40-car_0257",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0257.off",
+      "source_faces": 23003,
+      "faces": 4999,
+      "vertices": 2265,
+      "size_m": [
+        4.3,
+        1.821,
+        1.616
+      ],
+      "car_mesh": "modelnet40-car_0257/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0257/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        662,
+        585,
+        710,
+        592,
+        768,
+        471,
+        822,
+        492
+      ]
+    },
+    {
+      "id": "car_0259",
+      "bundle": "modelnet40-car_0259",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0259.off",
+      "source_faces": 34407,
+      "faces": 4672,
+      "vertices": 2214,
+      "size_m": [
+        4.3,
+        1.653,
+        1.28
+      ],
+      "car_mesh": "modelnet40-car_0259/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0259/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        706,
+        218,
+        704,
+        216,
+        1284,
+        226,
+        1312,
+        229
+      ]
+    },
+    {
+      "id": "car_0260",
+      "bundle": "modelnet40-car_0260",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0260.off",
+      "source_faces": 4445,
+      "faces": 4445,
+      "vertices": 3233,
+      "size_m": [
+        4.3,
+        1.849,
+        1.381
+      ],
+      "car_mesh": "modelnet40-car_0260/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0260/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        530,
+        291,
+        507,
+        298,
+        863,
+        563,
+        867,
+        582
+      ]
+    },
+    {
+      "id": "car_0261",
+      "bundle": "modelnet40-car_0261",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0261.off",
+      "source_faces": 98752,
+      "faces": 4997,
+      "vertices": 2271,
+      "size_m": [
+        4.3,
+        1.801,
+        1.271
+      ],
+      "car_mesh": "modelnet40-car_0261/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0261/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        581,
+        720,
+        594,
+        819,
+        706,
+        436,
+        801,
+        527
+      ]
+    },
+    {
+      "id": "car_0262",
+      "bundle": "modelnet40-car_0262",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0262.off",
+      "source_faces": 182548,
+      "faces": 4992,
+      "vertices": 2329,
+      "size_m": [
+        4.3,
+        1.729,
+        1.282
+      ],
+      "car_mesh": "modelnet40-car_0262/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0262/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        736,
+        423,
+        853,
+        416,
+        1020,
+        360,
+        924,
+        367
+      ]
+    },
+    {
+      "id": "car_0263",
+      "bundle": "modelnet40-car_0263",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0263.off",
+      "source_faces": 24518,
+      "faces": 4998,
+      "vertices": 1862,
+      "size_m": [
+        4.3,
+        1.496,
+        1.118
+      ],
+      "car_mesh": "modelnet40-car_0263/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0263/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        892,
+        337,
+        919,
+        335,
+        1056,
+        376,
+        1122,
+        392
+      ]
+    },
+    {
+      "id": "car_0264",
+      "bundle": "modelnet40-car_0264",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0264.off",
+      "source_faces": 9225,
+      "faces": 4998,
+      "vertices": 2857,
+      "size_m": [
+        4.3,
+        1.596,
+        1.242
+      ],
+      "car_mesh": "modelnet40-car_0264/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0264/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        674,
+        592,
+        611,
+        758,
+        874,
+        417,
+        898,
+        436
+      ]
+    },
+    {
+      "id": "car_0265",
+      "bundle": "modelnet40-car_0265",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0265.off",
+      "source_faces": 15956,
+      "faces": 4986,
+      "vertices": 2310,
+      "size_m": [
+        4.3,
+        1.772,
+        1.248
+      ],
+      "car_mesh": "modelnet40-car_0265/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0265/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        775,
+        542,
+        740,
+        531,
+        833,
+        402,
+        754,
+        500
+      ]
+    },
+    {
+      "id": "car_0266",
+      "bundle": "modelnet40-car_0266",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0266.off",
+      "source_faces": 65697,
+      "faces": 4997,
+      "vertices": 2293,
+      "size_m": [
+        4.3,
+        1.93,
+        1.446
+      ],
+      "car_mesh": "modelnet40-car_0266/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0266/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        650,
+        646,
+        662,
+        637,
+        694,
+        552,
+        684,
+        551
+      ]
+    },
+    {
+      "id": "car_0267",
+      "bundle": "modelnet40-car_0267",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0267.off",
+      "source_faces": 34192,
+      "faces": 4997,
+      "vertices": 2516,
+      "size_m": [
+        4.3,
+        1.602,
+        1.659
+      ],
+      "car_mesh": "modelnet40-car_0267/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0267/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        654,
+        398,
+        677,
+        366,
+        941,
+        532,
+        1048,
+        588
+      ]
+    },
+    {
+      "id": "car_0268",
+      "bundle": "modelnet40-car_0268",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0268.off",
+      "source_faces": 88852,
+      "faces": 4996,
+      "vertices": 2033,
+      "size_m": [
+        4.3,
+        1.435,
+        1.524
+      ],
+      "car_mesh": "modelnet40-car_0268/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0268/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        701,
+        354,
+        716,
+        403,
+        1376,
+        187,
+        1438,
+        167
+      ]
+    },
+    {
+      "id": "car_0269",
+      "bundle": "modelnet40-car_0269",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0269.off",
+      "source_faces": 42731,
+      "faces": 4989,
+      "vertices": 2255,
+      "size_m": [
+        4.3,
+        1.868,
+        1.321
+      ],
+      "car_mesh": "modelnet40-car_0269/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0269/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        671,
+        564,
+        728,
+        595,
+        628,
+        838,
+        742,
+        563
+      ]
+    },
+    {
+      "id": "car_0270",
+      "bundle": "modelnet40-car_0270",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0270.off",
+      "source_faces": 28072,
+      "faces": 5000,
+      "vertices": 2479,
+      "size_m": [
+        4.3,
+        2.348,
+        2.092
+      ],
+      "car_mesh": "modelnet40-car_0270/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0270/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        730,
+        447,
+        791,
+        462,
+        1087,
+        266,
+        1076,
+        273
+      ]
+    },
+    {
+      "id": "car_0271",
+      "bundle": "modelnet40-car_0271",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0271.off",
+      "source_faces": 58156,
+      "faces": 4990,
+      "vertices": 2123,
+      "size_m": [
+        4.3,
+        2.104,
+        1.677
+      ],
+      "car_mesh": "modelnet40-car_0271/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0271/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        771,
+        635,
+        801,
+        561,
+        722,
+        367,
+        766,
+        449
+      ]
+    },
+    {
+      "id": "car_0272",
+      "bundle": "modelnet40-car_0272",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0272.off",
+      "source_faces": 21146,
+      "faces": 4994,
+      "vertices": 2039,
+      "size_m": [
+        4.3,
+        1.941,
+        1.644
+      ],
+      "car_mesh": "modelnet40-car_0272/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0272/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        725,
+        587,
+        829,
+        591,
+        790,
+        541,
+        751,
+        552
+      ]
+    },
+    {
+      "id": "car_0273",
+      "bundle": "modelnet40-car_0273",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0273.off",
+      "source_faces": 52024,
+      "faces": 4938,
+      "vertices": 2117,
+      "size_m": [
+        4.3,
+        1.729,
+        1.385
+      ],
+      "car_mesh": "modelnet40-car_0273/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0273/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        777,
+        520,
+        672,
+        503,
+        1051,
+        380,
+        1002,
+        461
+      ]
+    },
+    {
+      "id": "car_0275",
+      "bundle": "modelnet40-car_0275",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0275.off",
+      "source_faces": 14754,
+      "faces": 5000,
+      "vertices": 2535,
+      "size_m": [
+        4.3,
+        2.098,
+        1.717
+      ],
+      "car_mesh": "modelnet40-car_0275/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0275/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        850,
+        588,
+        709,
+        642,
+        875,
+        290,
+        758,
+        351
+      ]
+    },
+    {
+      "id": "car_0276",
+      "bundle": "modelnet40-car_0276",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0276.off",
+      "source_faces": 33152,
+      "faces": 4987,
+      "vertices": 2300,
+      "size_m": [
+        4.3,
+        1.757,
+        1.207
+      ],
+      "car_mesh": "modelnet40-car_0276/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0276/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        783,
+        554,
+        848,
+        565,
+        641,
+        514,
+        662,
+        557
+      ]
+    },
+    {
+      "id": "car_0277",
+      "bundle": "modelnet40-car_0277",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0277.off",
+      "source_faces": 27122,
+      "faces": 5000,
+      "vertices": 2298,
+      "size_m": [
+        4.3,
+        1.749,
+        1.291
+      ],
+      "car_mesh": "modelnet40-car_0277/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0277/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        741,
+        452,
+        733,
+        481,
+        979,
+        377,
+        928,
+        386
+      ]
+    },
+    {
+      "id": "car_0278",
+      "bundle": "modelnet40-car_0278",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0278.off",
+      "source_faces": 42078,
+      "faces": 4998,
+      "vertices": 1936,
+      "size_m": [
+        4.3,
+        1.978,
+        1.167
+      ],
+      "car_mesh": "modelnet40-car_0278/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0278/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        725,
+        606,
+        669,
+        577,
+        897,
+        449,
+        857,
+        422
+      ]
+    },
+    {
+      "id": "car_0279",
+      "bundle": "modelnet40-car_0279",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0279.off",
+      "source_faces": 39833,
+      "faces": 4942,
+      "vertices": 2035,
+      "size_m": [
+        4.3,
+        1.749,
+        1.247
+      ],
+      "car_mesh": "modelnet40-car_0279/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0279/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        1007,
+        221,
+        1065,
+        206,
+        1135,
+        184,
+        1050,
+        166
+      ]
+    },
+    {
+      "id": "car_0280",
+      "bundle": "modelnet40-car_0280",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0280.off",
+      "source_faces": 35974,
+      "faces": 4446,
+      "vertices": 1977,
+      "size_m": [
+        4.3,
+        1.689,
+        1.152
+      ],
+      "car_mesh": "modelnet40-car_0280/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0280/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        833,
+        413,
+        838,
+        417,
+        713,
+        313,
+        715,
+        315
+      ]
+    },
+    {
+      "id": "car_0281",
+      "bundle": "modelnet40-car_0281",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0281.off",
+      "source_faces": 53732,
+      "faces": 4998,
+      "vertices": 2098,
+      "size_m": [
+        4.3,
+        1.723,
+        1.344
+      ],
+      "car_mesh": "modelnet40-car_0281/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0281/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        806,
+        559,
+        755,
+        551,
+        912,
+        400,
+        918,
+        400
+      ]
+    },
+    {
+      "id": "car_0283",
+      "bundle": "modelnet40-car_0283",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0283.off",
+      "source_faces": 36711,
+      "faces": 4978,
+      "vertices": 2177,
+      "size_m": [
+        4.3,
+        2.202,
+        1.702
+      ],
+      "car_mesh": "modelnet40-car_0283/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0283/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        812,
+        446,
+        814,
+        442,
+        984,
+        283,
+        1002,
+        284
+      ]
+    },
+    {
+      "id": "car_0284",
+      "bundle": "modelnet40-car_0284",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0284.off",
+      "source_faces": 52583,
+      "faces": 4998,
+      "vertices": 2174,
+      "size_m": [
+        4.3,
+        1.768,
+        1.146
+      ],
+      "car_mesh": "modelnet40-car_0284/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0284/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        1110,
+        122,
+        1072,
+        139,
+        1176,
+        177,
+        1132,
+        167
+      ]
+    },
+    {
+      "id": "car_0285",
+      "bundle": "modelnet40-car_0285",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0285.off",
+      "source_faces": 112867,
+      "faces": 4986,
+      "vertices": 2111,
+      "size_m": [
+        4.3,
+        1.851,
+        1.208
+      ],
+      "car_mesh": "modelnet40-car_0285/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0285/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        852,
+        503,
+        855,
+        498,
+        910,
+        463,
+        885,
+        382
+      ]
+    },
+    {
+      "id": "car_0286",
+      "bundle": "modelnet40-car_0286",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0286.off",
+      "source_faces": 10914,
+      "faces": 5000,
+      "vertices": 2503,
+      "size_m": [
+        4.3,
+        1.81,
+        1.796
+      ],
+      "car_mesh": "modelnet40-car_0286/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0286/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        823,
+        349,
+        818,
+        337,
+        1001,
+        388,
+        1000,
+        350
+      ]
+    },
+    {
+      "id": "car_0287",
+      "bundle": "modelnet40-car_0287",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0287.off",
+      "source_faces": 131426,
+      "faces": 4997,
+      "vertices": 2233,
+      "size_m": [
+        4.3,
+        1.825,
+        1.231
+      ],
+      "car_mesh": "modelnet40-car_0287/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0287/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        650,
+        349,
+        616,
+        229,
+        1214,
+        800,
+        984,
+        671
+      ]
+    },
+    {
+      "id": "car_0288",
+      "bundle": "modelnet40-car_0288",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0288.off",
+      "source_faces": 116515,
+      "faces": 4999,
+      "vertices": 2162,
+      "size_m": [
+        4.3,
+        1.708,
+        1.064
+      ],
+      "car_mesh": "modelnet40-car_0288/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0288/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        799,
+        513,
+        697,
+        531,
+        923,
+        504,
+        887,
+        587
+      ]
+    },
+    {
+      "id": "car_0290",
+      "bundle": "modelnet40-car_0290",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0290.off",
+      "source_faces": 31023,
+      "faces": 4997,
+      "vertices": 2282,
+      "size_m": [
+        4.3,
+        1.891,
+        1.565
+      ],
+      "car_mesh": "modelnet40-car_0290/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0290/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        669,
+        724,
+        702,
+        725,
+        713,
+        452,
+        778,
+        398
+      ]
+    },
+    {
+      "id": "car_0291",
+      "bundle": "modelnet40-car_0291",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0291.off",
+      "source_faces": 74223,
+      "faces": 4982,
+      "vertices": 1699,
+      "size_m": [
+        4.3,
+        1.727,
+        1.192
+      ],
+      "car_mesh": "modelnet40-car_0291/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0291/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        798,
+        584,
+        776,
+        586,
+        899,
+        476,
+        892,
+        522
+      ]
+    },
+    {
+      "id": "car_0292",
+      "bundle": "modelnet40-car_0292",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0292.off",
+      "source_faces": 66386,
+      "faces": 4999,
+      "vertices": 2000,
+      "size_m": [
+        4.3,
+        1.825,
+        1.16
+      ],
+      "car_mesh": "modelnet40-car_0292/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0292/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        756,
+        672,
+        694,
+        690,
+        693,
+        534,
+        718,
+        557
+      ]
+    },
+    {
+      "id": "car_0293",
+      "bundle": "modelnet40-car_0293",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0293.off",
+      "source_faces": 48158,
+      "faces": 4962,
+      "vertices": 2428,
+      "size_m": [
+        4.3,
+        1.613,
+        1.325
+      ],
+      "car_mesh": "modelnet40-car_0293/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0293/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        642,
+        756,
+        666,
+        716,
+        770,
+        450,
+        766,
+        430
+      ]
+    },
+    {
+      "id": "car_0294",
+      "bundle": "modelnet40-car_0294",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0294.off",
+      "source_faces": 63720,
+      "faces": 4998,
+      "vertices": 2154,
+      "size_m": [
+        4.3,
+        1.74,
+        1.608
+      ],
+      "car_mesh": "modelnet40-car_0294/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0294/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        694,
+        662,
+        693,
+        659,
+        743,
+        552,
+        716,
+        544
+      ]
+    },
+    {
+      "id": "car_0295",
+      "bundle": "modelnet40-car_0295",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0295.off",
+      "source_faces": 235346,
+      "faces": 4988,
+      "vertices": 1842,
+      "size_m": [
+        4.3,
+        1.723,
+        1.544
+      ],
+      "car_mesh": "modelnet40-car_0295/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0295/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        1082,
+        363,
+        1208,
+        356,
+        896,
+        217,
+        876,
+        259
+      ]
+    },
+    {
+      "id": "car_0296",
+      "bundle": "modelnet40-car_0296",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0296.off",
+      "source_faces": 44910,
+      "faces": 4990,
+      "vertices": 2288,
+      "size_m": [
+        4.3,
+        1.74,
+        1.491
+      ],
+      "car_mesh": "modelnet40-car_0296/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0296/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        785,
+        510,
+        823,
+        498,
+        813,
+        335,
+        861,
+        507
+      ]
+    },
+    {
+      "id": "car_0297",
+      "bundle": "modelnet40-car_0297",
+      "split": "test",
+      "source": "/Users/artemmuradan/Downloads/ModelNet40/car/test/car_0297.off",
+      "source_faces": 29174,
+      "faces": 4965,
+      "vertices": 2155,
+      "size_m": [
+        4.3,
+        1.825,
+        1.459
+      ],
+      "car_mesh": "modelnet40-car_0297/car_mesh.ply",
+      "spoof_divide": "modelnet40-car_0297/spoof/car_mesh_divide.pkl",
+      "divide_faces_per_group": [
+        825,
+        501,
+        733,
+        489,
+        831,
+        512,
+        913,
+        499
+      ]
+    }
+  ]
+}
